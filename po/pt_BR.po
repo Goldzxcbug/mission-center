@@ -9,8 +9,8 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 11:51+0200\n"
 "PO-Revision-Date: 2026-12-02 06:51+0000\n"
-"Last-Translator: Professor Jônatas Alcalay "
-"<professor.alcalay@users.noreply.hosted.weblate.org>\n"
+"Last-Translator: Rafael Henrique "
+"<rafaelmobile124@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "mission-center/mission-center/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -37,7 +37,7 @@ msgstr ""
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:6
 msgid "Mission Center Developers"
-msgstr "Desenvolvedores do Central de Missões"
+msgstr "Desenvolvedores do Mission Center"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:17
 msgid "Monitor system resource usage"
