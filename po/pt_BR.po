@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: missioncenter\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 11:51+0200\n"
-"PO-Revision-Date: 2026-07-21 00:01+0000\n"
-"Last-Translator: Rubens Stuginski Jr <rubens.stuginski@gmail.com>\n"
+"PO-Revision-Date: 2026-12-02 06:51+0000\n"
+"Last-Translator: Professor Jônatas Alcalay "
+"<professor.alcalay@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Portuguese (Brazil) <https://hosted.weblate.org/projects/"
 "mission-center/mission-center/pt_BR/>\n"
 "Language: pt_BR\n"
@@ -17,12 +18,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: data/io.missioncenter.MissionCenter.desktop.in:2
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:4
 msgid "Mission Center"
-msgstr "Gerenciador de Tarefas"
+msgstr "Mission Center"
 
 #: data/io.missioncenter.MissionCenter.desktop.in:9
 msgid ""
@@ -71,7 +72,6 @@ msgid "Monitor RAM and Swap usage"
 msgstr "Monitorar utilização de RAM e Swap"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:25
-#, fuzzy
 msgid "See a breakdown of how the memory is being used by the system"
 msgstr "Ver um detalhamento de como a memória está sendo usada pelo sistema"
 
@@ -107,7 +107,7 @@ msgstr "Monitorar a utilização das fans"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:35
 msgid "Monitor battery charge and see detailed battery information"
-msgstr ""
+msgstr "Monitore a carga da bateria e veja informações detalhadas sobre ela"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:36
 msgid "See a breakdown of resource usage by app and process"
@@ -115,7 +115,7 @@ msgstr "Ver um detalhamento do uso de recursos por aplicativo e processo"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:37
 msgid "View and control system services using systemd or OpenRC"
-msgstr ""
+msgstr "Visualize e controle os serviços do sistema usando systemd ou OpenRC"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:38
 msgid "Supports a minified summary view for simple monitoring"
@@ -139,9 +139,10 @@ msgid ""
 "Per-process network monitoring requires manual setup, see the project wiki "
 "for more information"
 msgstr ""
+"O monitoramento de rede por processo requer configuração manual. Consulte a "
+"wiki do projeto para obter mais informações"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:46
-#, fuzzy
 msgid "Intel GPU monitoring is only supported for Broadwell and later GPUs"
 msgstr ""
 "Monitoramento de GPUs Intel somente é suportado para GPUs Broadwell e "
@@ -154,51 +155,62 @@ msgstr ""
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:69
 msgid "Per-thread CPU utilization and detailed processor information"
-msgstr ""
+msgstr "Utilização da CPU por thread e informações detalhadas do processador"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:73
 msgid "RAM and swap usage, memory composition and memory module details"
 msgstr ""
+"Uso de RAM e swap, composição da memória e detalhes do módulo de memória"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:77
 msgid "Activity, transfer rates and capacity for each storage device"
 msgstr ""
+"Atividade, taxas de transferência e capacidade de cada dispositivo de "
+"armazenamento"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:82
 msgid "Ethernet throughput, with adapter, hardware address and IP details"
 msgstr ""
+"Taxa de transferência Ethernet, com detalhes do adaptador, endereço de "
+"hardware e IP"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:86
 msgid "Wi-Fi throughput, with signal strength, frequency and IP details"
 msgstr ""
+"Taxa de transferência Wi-Fi, com detalhes de intensidade do sinal, "
+"frequência e IP"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:90
 msgid ""
 "GPU utilization, video encoding and decoding, memory usage and power draw"
 msgstr ""
+"Utilização da GPU, codificação e decodificação de vídeo, uso de memória e "
+"consumo de energia"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:94
 msgid "Fan speed and temperature history for every fan in the system"
-msgstr ""
+msgstr "Histórico de velocidade e temperatura de cada ventoinha do sistema"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:98
-#, fuzzy
 msgid "Resource usage broken down by running apps and processes"
-msgstr "Ver um detalhamento do uso de recursos por aplicativo e processo"
+msgstr ""
+"Utilização de recursos discriminada por aplicativos e processos em execução"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:103
 msgid ""
 "System services tab, showing the list of running services and associated "
 "actions"
 msgstr ""
+"A guia Serviços do sistema exibe a lista de serviços em execução e as ações "
+"associadas"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:108
 msgid "The CPU page using the dark color scheme"
-msgstr ""
+msgstr "A página da CPU está usando o esquema de cores escuro"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:113
 msgid "The disk page using the dark color scheme"
-msgstr ""
+msgstr "A página do disco usando o esquema de cores escura"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:46
 msgid "Which page is shown on application startup"
@@ -288,13 +300,15 @@ msgstr "Mostrar separador entre cada coluna na aba de Aplicativos"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:135
 msgid "Gray out values that equal zero in the Apps view"
-msgstr ""
+msgstr "Exibir em tom cinza os valores iguais a zero na aba Aplicativos."
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:140
 msgid ""
 "Show apps, processes and services as a tree, nesting child processes under "
 "their parents"
 msgstr ""
+"Exiba aplicativos, processos e serviços como uma árvore, aninhando processos "
+"filhos sob seus respectivos pais"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:145
 msgid "The column name by which the Apps page view is sorted"
@@ -311,7 +325,7 @@ msgstr "A ordem das colunas na aba de aplicativos"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:160
 msgid "The column name by which the Services page view is sorted"
-msgstr "O nome da coluna na qual a visualização da página Serviços é ordenada"
+msgstr "O nome da coluna pela qual a visualização da página Serviços é ordenada"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:165
 msgid "The sorting direction of the Services page view"
@@ -326,9 +340,8 @@ msgid "Which graph is shown on the CPU performance page"
 msgstr "Qual gráfico é mostrado na página de performance da CPU"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:182
-#, fuzzy
 msgid "Which graph is shown on the bottom graph of the CPU performance page"
-msgstr "Qual gráfico é mostrado na página de performance da CPU"
+msgstr "Qual gráfico é exibido na parte inferior da página de desempenho da CPU"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:187
 msgid "Show kernel times in the CPU graphs"
@@ -365,27 +378,26 @@ msgid "Show network information by default"
 msgstr "Mostrar informações de rede por padrão"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:228
-#, fuzzy
 msgid "Show wired network devices by default"
-msgstr "Mostrar informações de rede por padrão"
+msgstr "Exibir dispositivos de rede com fio por padrão"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:233
-#, fuzzy
 msgid "Show wireless network devices by default"
-msgstr "Mostrar informações de rede por padrão"
+msgstr "Exibir dispositivos de rede sem fio por padrão"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:238
-#, fuzzy
 msgid "Show VPN network devices by default"
-msgstr "Mostrar informações de rede por padrão"
+msgstr "Exibir dispositivos de rede VPN por padrão"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:243
 msgid "Show virtual network devices (Docker, Multipass, Bridge) by default"
 msgstr ""
+"Exibir dispositivos de rede virtuais (Docker, Multipass, Bridge) por padrão"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:248
 msgid "Show other network devices (Bluetooth, InfiniBand, WWAN) by default"
 msgstr ""
+"Exibir outros dispositivos de rede (Bluetooth, InfiniBand, WWAN) por padrão"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:253
 #: resources/ui/preferences/performance_page.blp:103
@@ -408,11 +420,11 @@ msgstr "Mostrar o gráfico de swap"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:279
 msgid "Middle Graph's Content and visibility"
-msgstr ""
+msgstr "Conteúdo e visibilidade do gráfico intermediário"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:285
 msgid "Bottom Graph's Content and visibility"
-msgstr ""
+msgstr "Conteúdo e visibilidade do gráfico inferior"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:291
 msgid "The ordering of entries in the application sidebar"
@@ -427,10 +439,12 @@ msgid ""
 "Per-device visibility overrides (semicolon-separated name:show or name:hide "
 "entries)"
 msgstr ""
+"Substituições de visibilidade por dispositivo (entradas name:show ou "
+"name:hide separadas por ponto e vírgula)"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:307
 msgid "If it's your first time running Mission Center"
-msgstr ""
+msgstr "Se esta for a sua primeira vez executando o Mission Center"
 
 #: resources/ui/apps_page/page.blp:87
 msgid "Collapse all apps and processes"
@@ -487,9 +501,8 @@ msgid "100%"
 msgstr "100%"
 
 #: resources/ui/performance_page/cpu.blp:167
-#, fuzzy
 msgid "Change _Top Graph To"
-msgstr "Mudar gráfico para"
+msgstr "Alterar _Gráfico Superior para"
 
 #: resources/ui/performance_page/cpu.blp:170
 msgid "Overall U_tilization"
@@ -829,9 +842,8 @@ msgid "Connection type:"
 msgstr "Tipo de conexão:"
 
 #: resources/ui/performance_page/network_details.blp:234
-#, fuzzy
 msgid "Connection status:"
-msgstr "Tipo de conexão:"
+msgstr "Status da conexão:"
 
 #: resources/ui/performance_page/network_details.blp:252
 msgid "SSID:"
@@ -987,9 +999,8 @@ msgid "Max PCI Express speed:"
 msgstr "Velocidade máxima PCI Express:"
 
 #: resources/ui/performance_page/gpu_details.blp:614
-#, fuzzy
 msgid "Device address:"
-msgstr "Endereço IPv4:"
+msgstr "Endereço do dispositivo:"
 
 #: resources/ui/performance_page/disk_smart_failure_dialog.blp:25
 msgid "Failed To Get SMART Data"
@@ -1047,7 +1058,7 @@ msgstr ""
 #: resources/ui/performance_page/disk_details.blp:356
 #: resources/ui/performance_page/battery_details.blp:261
 msgid "Serial:"
-msgstr ""
+msgstr "Serial:"
 
 #: resources/ui/performance_page/disk_details.blp:375
 msgid "Rotation Rate"
@@ -1055,7 +1066,7 @@ msgstr "Frequência de rotação"
 
 #: resources/ui/performance_page/disk_details.blp:496
 msgid "Partitions"
-msgstr ""
+msgstr "Partições"
 
 #: resources/ui/performance_page/cpu_details.blp:72
 msgid "Speed"
@@ -1128,9 +1139,8 @@ msgid "Battery"
 msgstr ""
 
 #: resources/ui/performance_page/battery.blp:62
-#, fuzzy
 msgid "Power input over "
-msgstr "Consumo de energia"
+msgstr "Entrada de energia acima de "
 
 #: resources/ui/performance_page/battery.blp:106
 #, fuzzy
@@ -1187,7 +1197,7 @@ msgstr ""
 
 #: resources/ui/performance_page/battery_details.blp:390
 msgid "Energy Full (design):"
-msgstr ""
+msgstr "Energia Total (design):"
 
 #: resources/ui/performance_page/battery_details.blp:408
 msgid "Voltage min (design):"
@@ -1269,11 +1279,11 @@ msgstr "Mostrar separador entre cada coluna"
 
 #: resources/ui/preferences/apps_services_page.blp:60
 msgid "Grey Out Zeroes"
-msgstr ""
+msgstr "Esmaecer zeros"
 
 #: resources/ui/preferences/apps_services_page.blp:61
 msgid "Gray out values that equal zero"
-msgstr ""
+msgstr "Os valores iguais a zero ficam esmaecidos"
 
 #: resources/ui/preferences/general_page.blp:25
 msgid "General"
@@ -1345,7 +1355,7 @@ msgstr "Mostrar Informações da Rede"
 
 #: resources/ui/preferences/performance_page.blp:79
 msgid "Wired"
-msgstr ""
+msgstr "Com fio"
 
 #: resources/ui/preferences/performance_page.blp:83
 msgid "Wireless"
@@ -1381,14 +1391,12 @@ msgid "Show Fan Information"
 msgstr "Mostrar Informações da Ventoinha"
 
 #: resources/ui/preferences/performance_page.blp:112
-#, fuzzy
 msgid "Show Battery Information"
-msgstr "Mostrar Informações de Memória"
+msgstr "Mostrar informações da bateria"
 
 #: resources/ui/preferences/performance_page.blp:113
-#, fuzzy
 msgid "Show battery information by default"
-msgstr "Mostrar informações da memória por padrão"
+msgstr "Mostrar informações da bateria por padrão"
 
 #: resources/ui/preferences/units_page.blp:25
 msgid "Units"
@@ -1452,7 +1460,7 @@ msgstr "Usar Bytes como unidade de medição para unidaded de disco"
 
 #: resources/ui/preferences/units_page.blp:80
 msgid "Use Bits as a Unit of Measurement for Disk Drives"
-msgstr "Usar Bits como unidade de medição para unidaded de disco"
+msgstr "Usar Bits como unidade de medida para unidades de disco"
 
 #: resources/ui/preferences/units_page.blp:87
 msgid "Drive Usage Base"
@@ -1540,7 +1548,7 @@ msgstr "Remover Todos os Filtros"
 
 #: resources/ui/services_page/page.blp:226
 msgid "Remove Filters"
-msgstr "Remover Filtros"
+msgstr "Remover filtros"
 
 #: resources/ui/widgets/theme_selector.blp:18
 #: resources/ui/widgets/theme_selector.blp:21
@@ -1594,22 +1602,20 @@ msgid "Show Services Page"
 msgstr "Mostrar aba de serviços"
 
 #: resources/ui/keyboard_shortcuts.blp:65
-#, fuzzy
 msgid "Show System Information"
-msgstr "Copiar informações do dispositivo"
+msgstr "Exibir informações do sistema"
 
 #: resources/ui/keyboard_shortcuts.blp:70 resources/ui/window.blp:110
 msgid "Toggle Sidebar"
 msgstr "Alternar Barra Lateral"
 
 #: resources/ui/keyboard_shortcuts.blp:75
-#, fuzzy
 msgid "Pause Updates"
-msgstr "Velocidade de atualização"
+msgstr "Pausar atualizações"
 
 #: resources/ui/keyboard_shortcuts.blp:76
 msgid "Hold to pause"
-msgstr ""
+msgstr "Mantenha pressionado para pausar"
 
 #: resources/ui/keyboard_shortcuts.blp:85
 msgid "Copy Device Information"
@@ -1722,7 +1728,7 @@ msgstr "Forçar parada"
 
 #: resources/ui/table_view/table_view.blp:128
 msgid "Send Signal"
-msgstr ""
+msgstr "Enviar Comando"
 
 #: resources/ui/table_view/table_view.blp:131
 msgid "Suspend (STOP)"
@@ -1911,9 +1917,8 @@ msgid "Logs"
 msgstr "Registros"
 
 #: resources/ui/about_system_dialog.blp:33 resources/ui/window.blp:169
-#, fuzzy
 msgid "System Information"
-msgstr "Copiar informações do dispositivo"
+msgstr "Informações do sistema"
 
 #: resources/ui/about_system_dialog.blp:40
 #, fuzzy
@@ -1921,9 +1926,8 @@ msgid "Copy All"
 msgstr "Encolher tudo"
 
 #: resources/ui/about_system_dialog.blp:67
-#, fuzzy
 msgid "Operating System Information"
-msgstr "Copiar informações do dispositivo"
+msgstr "Informações do Sistema Operacional"
 
 #: resources/ui/about_system_dialog.blp:72
 #: resources/ui/about_system_dialog.blp:102
@@ -1936,7 +1940,7 @@ msgstr "Copiar informações do dispositivo"
 #: resources/ui/about_system_dialog.blp:322
 #: resources/ui/about_system_dialog.blp:352
 msgid "copy"
-msgstr ""
+msgstr "copiar"
 
 #: resources/ui/about_system_dialog.blp:113
 #: resources/ui/about_system_dialog.blp:238
@@ -1947,11 +1951,11 @@ msgstr "Versão Vulkan:"
 
 #: resources/ui/about_system_dialog.blp:143
 msgid "Package Manager"
-msgstr ""
+msgstr "Gerenciador de Pacote"
 
 #: resources/ui/about_system_dialog.blp:173
 msgid "Package Manager Version"
-msgstr ""
+msgstr "Versão do Gerenciador de Pacote"
 
 #: resources/ui/about_system_dialog.blp:192
 #, fuzzy
@@ -1960,16 +1964,15 @@ msgstr "Mostrar Informações da Ventoinha"
 
 #: resources/ui/about_system_dialog.blp:208
 msgid "Kernel Release"
-msgstr ""
+msgstr "Versão do Kernel"
 
 #: resources/ui/about_system_dialog.blp:257
-#, fuzzy
 msgid "Desktop Environment Information"
-msgstr "Copiar informações do dispositivo"
+msgstr "Informações sobre o ambiente de trabalho"
 
 #: resources/ui/about_system_dialog.blp:333
 msgid "Windowing System"
-msgstr ""
+msgstr "Sistema de janelas"
 
 #: resources/ui/about_system_dialog.blp:363
 #, fuzzy
@@ -1978,13 +1981,15 @@ msgstr "Máquina virtual:"
 
 #: resources/ui/first_run_dialog.blp:43
 msgid "Enabling Additional Values"
-msgstr ""
+msgstr "Habilitando valores adicionais"
 
 #: resources/ui/first_run_dialog.blp:51
 msgid ""
 "CPU power draw, per-process network usage and fans may require additional "
 "setup"
 msgstr ""
+"O consumo de energia da CPU, o uso da rede por processo e as ventoinhas "
+"podem exigir configuração adicional"
 
 #: resources/ui/first_run_dialog.blp:61
 msgid ""
@@ -1992,18 +1997,21 @@ msgid ""
 "programs can abuse as a side channel to infer sensitive data (CVE-2020-8695 "
 "and CVE-2020-12912)."
 msgstr ""
+"Essa configuração torna os contadores de energia da CPU legíveis para todos "
+"os usuários, o que os programas podem explorar como um canal lateral para "
+"inferir dados sensíveis (CVE-2020-8695 e CVE-2020-12912)."
 
 #: resources/ui/first_run_dialog.blp:86
 msgid "Open Wiki"
-msgstr ""
+msgstr "Abrir Wiki"
 
 #: resources/ui/first_run_dialog.blp:115
 msgid "Run Additional Setup"
-msgstr ""
+msgstr "Executar configuração adicional"
 
 #: resources/ui/first_run_dialog.blp:128
 msgid "Running the additional setup"
-msgstr ""
+msgstr "Executando a configuração adicional"
 
 #: resources/ui/first_run_dialog.blp:134
 #: src/performance_page/widgets/eject_failure_dialog.rs:157
@@ -2015,25 +2023,23 @@ msgstr "Fechar"
 
 #: resources/ui/first_run_dialog.blp:143
 msgid "Revert Additional Setup"
-msgstr ""
+msgstr "Reverter configuração adicional"
 
 #: resources/ui/first_run_dialog.blp:144
 msgid "View Script"
 msgstr ""
 
 #: resources/ui/first_run_dialog.blp:148
-#, fuzzy
 msgid "Copy Script Location"
-msgstr "Copiar informações do dispositivo"
+msgstr "Copiar localização do script"
 
 #: resources/ui/first_run_dialog.blp:149
 msgid "Copy Command"
 msgstr ""
 
 #: resources/ui/first_run_dialog.blp:150
-#, fuzzy
 msgid "Copy Revert Command"
-msgstr "Copiar informações do dispositivo"
+msgstr "Copiar comando Reverter"
 
 #: resources/ui/window.blp:46
 msgid "Enable All"
@@ -2085,12 +2091,11 @@ msgstr "_Atalhos do teclado"
 
 #: resources/ui/window.blp:249
 msgid "Open _Wiki"
-msgstr ""
+msgstr "Abrir _Wiki"
 
 #: resources/ui/window.blp:255
-#, fuzzy
 msgid "Show _First Run Dialog"
-msgstr "Mostrar diálogo com detalhes"
+msgstr "Exibir a caixa de diálogo da primeira execução"
 
 #: resources/ui/window.blp:262
 msgid "_About Mission Center"
@@ -2320,13 +2325,13 @@ msgstr "{}%"
 #: src/performance_page/battery.rs:377
 #, fuzzy
 msgid "Percentage over "
-msgstr "Porcentagem PWM"
+msgstr "Percentagem acima "
 
 #: src/performance_page/battery.rs:419 src/performance_page/mod.rs:1577
 #: src/performance_page/mod.rs:2145
 #, rust-format
 msgid "Battery {}"
-msgstr ""
+msgstr "Bateria {}"
 
 #: src/performance_page/battery.rs:467 src/performance_page/battery.rs:677
 msgid "Time to Full"
@@ -2500,11 +2505,14 @@ msgid ""
 "instances). Displaying BogoMIPS value as a fallback. BogoMIPS is a delay "
 "loop calibration metric, not a true frequency measurement."
 msgstr ""
+"Os dados reais de frequência da CPU não estão disponíveis (comum em VMs, "
+"contêineres ou instâncias na nuvem). Exibindo o valor de BogoMIPS como "
+"alternativa. BogoMIPS é uma métrica de calibração do loop de atraso, não uma "
+"medição de frequência real."
 
 #: src/performance_page/cpu.rs:1046 src/performance_page/gpu.rs:1123
-#, fuzzy
 msgid "Power draw over "
-msgstr "Consumo de energia"
+msgstr "Consumo de energia acima de "
 
 #: src/performance_page/cpu.rs:1049 src/performance_page/gpu.rs:1126
 #, fuzzy
@@ -2623,7 +2631,7 @@ msgstr "{}: {}"
 #: src/performance_page/network.rs:42
 msgctxt "network connection kind"
 msgid "Wired"
-msgstr ""
+msgstr "Com fio"
 
 #: src/performance_page/network.rs:43
 msgctxt "network connection kind"
@@ -2644,21 +2652,19 @@ msgstr "Outro"
 
 #: src/performance_page/network.rs:55
 msgid "Disconnected"
-msgstr ""
+msgstr "Desconectado"
 
 #: src/performance_page/network.rs:56
 msgid "Disconnecting"
 msgstr ""
 
 #: src/performance_page/network.rs:57
-#, fuzzy
 msgid "Connected"
-msgstr "Tipo de conexão:"
+msgstr "Conectado"
 
 #: src/performance_page/network.rs:58
-#, fuzzy
 msgid "Connecting"
-msgstr "Tipo de conexão:"
+msgstr "Conectando"
 
 #: src/performance_page/network.rs:59
 msgid "Configuring"
@@ -2669,9 +2675,8 @@ msgid "Waiting for auth"
 msgstr ""
 
 #: src/performance_page/network.rs:61
-#, fuzzy
 msgid "Unavailable"
-msgstr "Disponível"
+msgstr "Indisponível"
 
 #: src/performance_page/network.rs:62
 #, fuzzy
@@ -2683,25 +2688,25 @@ msgid "Only available in Tree View"
 msgstr ""
 
 #: src/services_page/mod.rs:99
-#, fuzzy, rust-format
+#, rust-format
 msgid "{} Total Service"
 msgid_plural "{} Total Services"
-msgstr[0] "Iniciar serviço"
-msgstr[1] "Iniciar serviço"
+msgstr[0] "{} Serviço Total"
+msgstr[1] "{} Serviços Totais"
 
 #: src/services_page/mod.rs:144
 msgid "No services match the current filters"
-msgstr ""
+msgstr "Nenhum serviço foi encontrado com os filtros atuais"
 
 #: src/services_page/mod.rs:146
 msgid "No filters applied"
-msgstr ""
+msgstr "Nenhum filtro aplicado"
 
 #: src/services_page/mod.rs:153
-#, fuzzy, rust-format
+#, rust-format
 msgid "{} {} Service"
 msgid_plural "{} {} Services"
-msgstr[0] "{} Serviços em Execução"
+msgstr[0] "{} Serviço em Execução"
 msgstr[1] "{} Serviços em Execução"
 
 #: src/services_page/mod.rs:182
@@ -2738,11 +2743,16 @@ msgid ""
 "the Snap package. The wiki describes how to enable CPU power draw and fan "
 "readings on the host."
 msgstr ""
+"O Mission Center é instalado como um pacote Snap, que é executado em um "
+"ambiente isolado (sandbox) que não pode alterar as configurações do sistema. "
+"O uso de rede por processo não está disponível no pacote Snap. A wiki "
+"descreve como habilitar o consumo de energia da CPU e a leitura da ventoinha "
+"no host."
 
 #: src/first_run_dialog.rs:157
 #, rust-format
 msgid "The additional setup is unavailable: {}"
-msgstr ""
+msgstr "A configuração adicional não está disponível: {}"
 
 #: src/first_run_dialog.rs:295
 #, fuzzy
@@ -2750,19 +2760,20 @@ msgid "Failed to Open Script"
 msgstr "Falha ao ejetar"
 
 #: src/first_run_dialog.rs:298
-#, fuzzy
 msgid "Copy File Location"
-msgstr "Copiar informações do dispositivo"
+msgstr "Copiar localização do arquivo"
 
 #: src/first_run_dialog.rs:313
 msgid "Additional Setup Reverted"
-msgstr ""
+msgstr "Configuração adicional revertida"
 
 #: src/first_run_dialog.rs:315
 msgid ""
 "Restart your computer at your earliest convenience to fully revert the "
 "changes."
 msgstr ""
+"Reinicie o computador assim que possível para reverter completamente as "
+"alterações."
 
 #: src/first_run_dialog.rs:323
 msgid "Restart Mission Center to apply changes?"
@@ -2778,7 +2789,7 @@ msgstr ""
 
 #: src/first_run_dialog.rs:348
 msgid "Revert Setup Script Failed"
-msgstr ""
+msgstr "Falha ao reverter o script de configuração"
 
 #: src/first_run_dialog.rs:350
 msgid "Setup Script Failed"
