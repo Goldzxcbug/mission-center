@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: missioncenter\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 11:51+0200\n"
-"PO-Revision-Date: 2026-07-14 07:01+0000\n"
+"PO-Revision-Date: 2026-12-03 11:51+0000\n"
 "Last-Translator: NooB9496 <noob9496@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Polish <https://hosted.weblate.org/projects/mission-center/"
 "mission-center/pl/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #: data/io.missioncenter.MissionCenter.desktop.in:2
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:4
@@ -72,10 +72,9 @@ msgid "Monitor RAM and Swap usage"
 msgstr "Monitoruj użycie pamięci RAM i wymiany"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:25
-#, fuzzy
 msgid "See a breakdown of how the memory is being used by the system"
 msgstr ""
-"Wyświetl rozbicie, w jaki sposób pamięć jest wykorzystywana przez system"
+"Zobacz szczegółowe informacje na temat wykorzystania pamięci przez system"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:26
 msgid "Monitor Disk utilization and transfer rates"
@@ -111,6 +110,8 @@ msgstr "Monitoruj wiatraki systemowe"
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:35
 msgid "Monitor battery charge and see detailed battery information"
 msgstr ""
+"Sprawdzaj poziom naładowania baterii i przeglądaj szczegółowe informacje o "
+"baterii"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:36
 msgid "See a breakdown of resource usage by app and process"
@@ -119,6 +120,7 @@ msgstr "Zobacz zestawienie wykorzystania zasobów według aplikacji i procesu"
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:37
 msgid "View and control system services using systemd or OpenRC"
 msgstr ""
+"Wyświetlanie i sterowanie usługami systemowymi za pomocą systemd lub OpenRC"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:38
 msgid "Supports a minified summary view for simple monitoring"
@@ -141,14 +143,14 @@ msgid ""
 "Per-process network monitoring requires manual setup, see the project wiki "
 "for more information"
 msgstr ""
+"Monitorowanie sieci na poziomie poszczególnych procesów wymaga ręcznej "
+"konfiguracji, więcej informacji można znaleźć na wiki projektu"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:46
-#, fuzzy
 msgid "Intel GPU monitoring is only supported for Broadwell and later GPUs"
 msgstr ""
-"Monitorowanie kart firmy Intel jest obsługiwane tylko dla kart architektury "
-"Broadwell lub późniejszych. Nie ma opcji monitorowania VRAM, zużycia mocy "
-"oraz temperatury"
+"Monitorowanie procesorów graficznych Intel jest obsługiwane wyłącznie w "
+"przypadku procesorów graficznych z serii Broadwell i nowszych"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:48
 msgid "Comments, suggestions, bug reports and contributions welcome"
@@ -158,50 +160,63 @@ msgstr ""
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:69
 msgid "Per-thread CPU utilization and detailed processor information"
 msgstr ""
+"Wykorzystanie procesora w poszczególnych wątkach oraz szczegółowe informacje "
+"o procesorze"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:73
 msgid "RAM and swap usage, memory composition and memory module details"
 msgstr ""
+"Wykorzystanie pamięci RAM i obszaru wymiany, skład pamięci oraz szczegóły "
+"dotyczące modułów pamięci"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:77
 msgid "Activity, transfer rates and capacity for each storage device"
 msgstr ""
+"Aktywność, szybkość transferu i pojemność każdego urządzenia pamięci masowej"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:82
 msgid "Ethernet throughput, with adapter, hardware address and IP details"
 msgstr ""
+"Przepustowość sieci Ethernet wraz z danymi dotyczącymi karty sieciowej, "
+"adresu sprzętowego i adresu IP"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:86
 msgid "Wi-Fi throughput, with signal strength, frequency and IP details"
 msgstr ""
+"Przepustowość sieci Wi-Fi wraz z informacjami o sile sygnału, częstotliwości "
+"i adresie IP"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:90
 msgid ""
 "GPU utilization, video encoding and decoding, memory usage and power draw"
 msgstr ""
+"Wykorzystanie procesora graficznego, kodowanie i dekodowanie wideo, zużycie "
+"pamięci oraz pobór mocy"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:94
 msgid "Fan speed and temperature history for every fan in the system"
 msgstr ""
+"Historia prędkości obrotowej i temperatury każdego wentylatora w systemie"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:98
-#, fuzzy
 msgid "Resource usage broken down by running apps and processes"
-msgstr "Zobacz zestawienie wykorzystania zasobów według aplikacji i procesu"
+msgstr "Wykorzystanie zasobów w podziale na uruchomione aplikacje i procesy"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:103
 msgid ""
 "System services tab, showing the list of running services and associated "
 "actions"
 msgstr ""
+"Zakładka Usługi systemowe, zawierająca listę uruchomionych usług oraz "
+"powiązane z nimi działania"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:108
 msgid "The CPU page using the dark color scheme"
-msgstr ""
+msgstr "Strona poświęcona procesorowi, wykorzystująca ciemną kolorystykę"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:113
 msgid "The disk page using the dark color scheme"
-msgstr ""
+msgstr "Strona dysku w ciemnej kolorystyce"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:46
 msgid "Which page is shown on application startup"
@@ -306,6 +321,8 @@ msgid ""
 "Show apps, processes and services as a tree, nesting child processes under "
 "their parents"
 msgstr ""
+"Wyświetlaj aplikacje, procesy i usługi w postaci drzewa, umieszczając "
+"procesy potomne pod procesami nadrzędnymi"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:145
 msgid "The column name by which the Apps page view is sorted"
@@ -751,14 +768,12 @@ msgid "Available"
 msgstr "Dostępne"
 
 #: resources/ui/performance_page/memory_details.blp:136
-#, fuzzy
 msgid "Standby"
-msgstr "Czuwanie:"
+msgstr "Czuwanie"
 
 #: resources/ui/performance_page/memory_details.blp:170
-#, fuzzy
 msgid "Modified"
-msgstr "Zmodyfikowano:"
+msgstr "Zmodyfikowano"
 
 #: resources/ui/performance_page/memory_details.blp:204
 msgid "Cached"
@@ -851,9 +866,8 @@ msgid "Frequency:"
 msgstr "Częstotliwość:"
 
 #: resources/ui/performance_page/network_details.blp:328
-#, fuzzy
 msgid "Temperature:"
-msgstr "Temperatura"
+msgstr "Temperatura:"
 
 #: resources/ui/performance_page/network_details.blp:345
 msgid "Hardware address:"
@@ -984,9 +998,8 @@ msgid "Max PCI Express speed:"
 msgstr "Maksymalna prędkość PCI Express:"
 
 #: resources/ui/performance_page/gpu_details.blp:614
-#, fuzzy
 msgid "Device address:"
-msgstr "Adres IPv4:"
+msgstr "Adres urządzenia:"
 
 #: resources/ui/performance_page/disk_smart_failure_dialog.blp:25
 msgid "Failed To Get SMART Data"
@@ -1125,36 +1138,32 @@ msgid "Battery"
 msgstr "Bateria"
 
 #: resources/ui/performance_page/battery.blp:62
-#, fuzzy
 msgid "Power input over "
-msgstr "Pobór mocy przekroczył "
+msgstr "Pobór mocy powyżej "
 
 #: resources/ui/performance_page/battery.blp:106
-#, fuzzy
 msgid "Power Output"
-msgstr "Włączone:"
+msgstr "Moc wyjściowa"
 
 #: resources/ui/performance_page/battery.blp:125
 msgid "Battery Charge over past week"
-msgstr ""
+msgstr "Poziom naładowania baterii w ciągu ostatniego tygodnia"
 
 #: resources/ui/performance_page/battery_details.blp:54
-#, fuzzy
 msgid "Percentage"
-msgstr "Procent PWM"
+msgstr "Wartość procentowa"
 
 #: resources/ui/performance_page/battery_details.blp:78
 msgid "Energy"
-msgstr ""
+msgstr "Energia"
 
 #: resources/ui/performance_page/battery_details.blp:112
 msgid "Voltage"
-msgstr ""
+msgstr "Napięcie"
 
 #: resources/ui/performance_page/battery_details.blp:136
-#, fuzzy
 msgid "Power"
-msgstr "Pobór prądu"
+msgstr "Zasilanie"
 
 #: resources/ui/performance_page/battery_details.blp:166
 #: resources/ui/table_view/service_details_dialog.blp:59
@@ -1162,53 +1171,48 @@ msgid "State"
 msgstr "Stan"
 
 #: resources/ui/performance_page/battery_details.blp:222
-#, fuzzy
 msgid "Charge Cycles"
-msgstr "Cykle zasilania"
+msgstr "Cykle ładowania"
 
 #: resources/ui/performance_page/battery_details.blp:299
-#, fuzzy
 msgid "Powering System:"
-msgstr "System okienkowy"
+msgstr "Układ zasilania:"
 
 #: resources/ui/performance_page/battery_details.blp:317
 msgid "Technology:"
-msgstr ""
+msgstr "Technologia:"
 
 #: resources/ui/performance_page/battery_details.blp:354
 msgid "Energy Empty:"
-msgstr ""
+msgstr "Brak energii:"
 
 #: resources/ui/performance_page/battery_details.blp:372
 msgid "Energy Full:"
-msgstr ""
+msgstr "Pełne naładowanie:"
 
 #: resources/ui/performance_page/battery_details.blp:390
 msgid "Energy Full (design):"
-msgstr ""
+msgstr "Pełne naładowanie (znamionowe):"
 
 #: resources/ui/performance_page/battery_details.blp:408
 msgid "Voltage min (design):"
-msgstr ""
+msgstr "Minimalne napięcie (znamionowe):"
 
 #: resources/ui/performance_page/battery_details.blp:426
 msgid "Voltage max (design):"
-msgstr ""
+msgstr "Maksymalne napięcie (znamionowe):"
 
 #: resources/ui/performance_page/battery_details.blp:444
-#, fuzzy
 msgid "Charge Threshold:"
-msgstr "Zapasowe progi"
+msgstr "Próg naładowania:"
 
 #: resources/ui/performance_page/battery_details.blp:462
-#, fuzzy
 msgid "Charge Start Threshold:"
-msgstr "Zapasowe progi"
+msgstr "Próg rozpoczęcia ładowania:"
 
 #: resources/ui/performance_page/battery_details.blp:480
-#, fuzzy
 msgid "Charge End Threshold:"
-msgstr "Zapasowe progi"
+msgstr "Próg zakończenia ładowania:"
 
 #: resources/ui/preferences/apps_services_page.blp:25
 msgid "Apps & Services"
@@ -1216,11 +1220,12 @@ msgstr "Aplikacje i usługi"
 
 #: resources/ui/preferences/apps_services_page.blp:30
 msgid "Tree View"
-msgstr ""
+msgstr "Widok drzewa"
 
 #: resources/ui/preferences/apps_services_page.blp:31
 msgid "Nest child processes under their parent app, process or service"
 msgstr ""
+"Umieszczanie procesów potomnych pod aplikacją, procesem lub usługą nadrzędną"
 
 #: resources/ui/preferences/apps_services_page.blp:35
 msgid "Merge Process Stats"
@@ -1577,22 +1582,20 @@ msgid "Show Services Page"
 msgstr "Pokaż stronę serwisów"
 
 #: resources/ui/keyboard_shortcuts.blp:65
-#, fuzzy
 msgid "Show System Information"
-msgstr "_Informacje o systemie"
+msgstr "Pokaż informacje o systemie"
 
 #: resources/ui/keyboard_shortcuts.blp:70 resources/ui/window.blp:110
 msgid "Toggle Sidebar"
 msgstr "Pasek boczny"
 
 #: resources/ui/keyboard_shortcuts.blp:75
-#, fuzzy
 msgid "Pause Updates"
-msgstr "Aktualizacje"
+msgstr "Wstrzymaj aktualizacje"
 
 #: resources/ui/keyboard_shortcuts.blp:76
 msgid "Hold to pause"
-msgstr ""
+msgstr "Przytrzymaj, aby wstrzymać"
 
 #: resources/ui/keyboard_shortcuts.blp:85
 msgid "Copy Device Information"
@@ -1893,14 +1896,12 @@ msgid "Logs"
 msgstr "Logi"
 
 #: resources/ui/about_system_dialog.blp:33 resources/ui/window.blp:169
-#, fuzzy
 msgid "System Information"
-msgstr "_Informacje o systemie"
+msgstr "Informacje o systemie"
 
 #: resources/ui/about_system_dialog.blp:40
-#, fuzzy
 msgid "Copy All"
-msgstr "Zwiń wszystkie"
+msgstr "Kopiuj wszystko"
 
 #: resources/ui/about_system_dialog.blp:67
 msgid "Operating System Information"
@@ -1917,7 +1918,7 @@ msgstr "Informacje o systemie operacyjnym"
 #: resources/ui/about_system_dialog.blp:322
 #: resources/ui/about_system_dialog.blp:352
 msgid "copy"
-msgstr ""
+msgstr "kopiuj"
 
 #: resources/ui/about_system_dialog.blp:113
 #: resources/ui/about_system_dialog.blp:238
@@ -1955,13 +1956,15 @@ msgstr "Terminal wirtualny"
 
 #: resources/ui/first_run_dialog.blp:43
 msgid "Enabling Additional Values"
-msgstr ""
+msgstr "Włączanie dodatkowych wartości"
 
 #: resources/ui/first_run_dialog.blp:51
 msgid ""
 "CPU power draw, per-process network usage and fans may require additional "
 "setup"
 msgstr ""
+"Pobór mocy przez procesor, wykorzystanie sieci przez poszczególne procesy "
+"oraz wentylatory mogą wymagać dodatkowej konfiguracji"
 
 #: resources/ui/first_run_dialog.blp:61
 msgid ""
@@ -1969,19 +1972,21 @@ msgid ""
 "programs can abuse as a side channel to infer sensitive data (CVE-2020-8695 "
 "and CVE-2020-12912)."
 msgstr ""
+"Taka konfiguracja sprawia, że liczniki energii procesora są dostępne dla "
+"wszystkich użytkowników, co programy mogą wykorzystać jako kanał boczny do "
+"wydobycia poufnych danych (CVE-2020-8695 i CVE-2020-12912)."
 
 #: resources/ui/first_run_dialog.blp:86
-#, fuzzy
 msgid "Open Wiki"
-msgstr "Otwórz _Wiki"
+msgstr "Otwórz Wiki"
 
 #: resources/ui/first_run_dialog.blp:115
 msgid "Run Additional Setup"
-msgstr ""
+msgstr "Uruchom dodatkową konfigurację"
 
 #: resources/ui/first_run_dialog.blp:128
 msgid "Running the additional setup"
-msgstr ""
+msgstr "Przeprowadzenie dodatkowej konfiguracji"
 
 #: resources/ui/first_run_dialog.blp:134
 #: src/performance_page/widgets/eject_failure_dialog.rs:157
@@ -1993,25 +1998,23 @@ msgstr "Zamknij"
 
 #: resources/ui/first_run_dialog.blp:143
 msgid "Revert Additional Setup"
-msgstr ""
+msgstr "Cofnij dodatkową konfigurację"
 
 #: resources/ui/first_run_dialog.blp:144
 msgid "View Script"
-msgstr ""
+msgstr "Pokaż skrypt"
 
 #: resources/ui/first_run_dialog.blp:148
-#, fuzzy
 msgid "Copy Script Location"
-msgstr "Lokalizacja pliku"
+msgstr "Skopiuj lokalizację skryptu"
 
 #: resources/ui/first_run_dialog.blp:149
 msgid "Copy Command"
-msgstr ""
+msgstr "Kopiuj komendę"
 
 #: resources/ui/first_run_dialog.blp:150
-#, fuzzy
 msgid "Copy Revert Command"
-msgstr "Skopiuj informacje o urządzeniu"
+msgstr "Polecenie kopiowania i przywracania"
 
 #: resources/ui/window.blp:46
 msgid "Enable All"
@@ -2268,9 +2271,9 @@ msgstr ""
 #: src/performance_page/widgets/partition_usage_item.rs:133
 msgid "Additional mount point:"
 msgid_plural "Additional mount points:"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Dodatkowy punkt montowania:"
+msgstr[1] "Dodatkowe punkty montowania:"
+msgstr[2] "Dodatkowe punktów montowania:"
 
 #: src/performance_page/widgets/smart_sata_dialog_row.rs:104
 #, rust-format
@@ -2296,9 +2299,8 @@ msgid "{}%"
 msgstr "{}%"
 
 #: src/performance_page/battery.rs:377
-#, fuzzy
 msgid "Percentage over "
-msgstr "Procent PWM"
+msgstr "Procent powyżej "
 
 #: src/performance_page/battery.rs:419 src/performance_page/mod.rs:1577
 #: src/performance_page/mod.rs:2145
@@ -2308,16 +2310,16 @@ msgstr "Bateria {}"
 
 #: src/performance_page/battery.rs:467 src/performance_page/battery.rs:677
 msgid "Time to Full"
-msgstr ""
+msgstr "Czas do pełnego naładowania"
 
 #: src/performance_page/battery.rs:471
 msgid "Time to Empty"
-msgstr ""
+msgstr "Czas do pełnego rozładowania"
 
 #. 2nd bit is firmware controlled
 #: src/performance_page/battery.rs:501
 msgid "Firmware"
-msgstr ""
+msgstr "Oprogramowanie"
 
 #: src/performance_page/battery.rs:582 src/performance_page/cpu.rs:553
 #: src/performance_page/fan.rs:298 src/performance_page/gpu.rs:593
@@ -2326,151 +2328,147 @@ msgstr "Niewspierane"
 
 #: src/performance_page/battery.rs:1049
 msgid "Charging"
-msgstr ""
+msgstr "Ładowanie"
 
 #: src/performance_page/battery.rs:1050
 msgid "Discharging"
-msgstr ""
+msgstr "Rozładowywanie"
 
 #: src/performance_page/battery.rs:1051
 msgid "Empty"
-msgstr ""
+msgstr "Pusta"
 
 #: src/performance_page/battery.rs:1052
 msgid "Full"
-msgstr ""
+msgstr "Pełna"
 
 #: src/performance_page/battery.rs:1063
 msgid "LinePower"
-msgstr ""
+msgstr "Zasilanie sieciowe"
 
 #: src/performance_page/battery.rs:1065
 msgid "UPS"
-msgstr ""
+msgstr "UPS"
 
 #: src/performance_page/battery.rs:1066
 msgid "Monitor"
-msgstr ""
+msgstr "Monitor"
 
 #: src/performance_page/battery.rs:1067
 msgid "Mouse"
-msgstr ""
+msgstr "Myszka"
 
 #: src/performance_page/battery.rs:1068
-#, fuzzy
 msgid "Keyboard"
-msgstr "Skróty klawiszowe"
+msgstr "Klawiatura"
 
 #: src/performance_page/battery.rs:1069
-#, fuzzy
 msgid "PDA"
-msgstr "PID"
+msgstr "PDA"
 
 #: src/performance_page/battery.rs:1070
 msgid "Phone"
-msgstr ""
+msgstr "Telefon"
 
 #: src/performance_page/battery.rs:1071
 msgid "Media player"
-msgstr ""
+msgstr "Odtwarzacz mediów"
 
 #: src/performance_page/battery.rs:1072
-#, fuzzy
 msgid "Tablet"
-msgstr "Włączony"
+msgstr "Tablet"
 
 #: src/performance_page/battery.rs:1073
 msgid "Computer"
-msgstr ""
+msgstr "Komputer"
 
 #: src/performance_page/battery.rs:1074
 msgid "Gaming Input"
-msgstr ""
+msgstr "Urządzenia wejściowe do gier"
 
 #: src/performance_page/battery.rs:1075
 msgid "Pen"
-msgstr ""
+msgstr "Rysik"
 
 #: src/performance_page/battery.rs:1076
 msgid "Touchpad"
-msgstr ""
+msgstr "Touchpad"
 
 #: src/performance_page/battery.rs:1077
 msgid "Modem"
-msgstr ""
+msgstr "Modem"
 
 #: src/performance_page/battery.rs:1079
 msgid "Headset"
-msgstr ""
+msgstr "Zestaw słuchawkowy"
 
 #: src/performance_page/battery.rs:1080
 msgid "Speakers"
-msgstr ""
+msgstr "Głośniki"
 
 #: src/performance_page/battery.rs:1081
 msgid "Headphones"
-msgstr ""
+msgstr "Słuchawki"
 
 #: src/performance_page/battery.rs:1082
 msgid "Video"
-msgstr ""
+msgstr "Wideo"
 
 #: src/performance_page/battery.rs:1083
-#, fuzzy
 msgid "Other Audio"
-msgstr "Inne"
+msgstr "Inne źródło dźwięku"
 
 #: src/performance_page/battery.rs:1084
 msgid "Remote Control"
-msgstr ""
+msgstr "Pilot zdalnego sterowania"
 
 #: src/performance_page/battery.rs:1085
 msgid "Printer"
-msgstr ""
+msgstr "Drukarka"
 
 #: src/performance_page/battery.rs:1086
 msgid "Scanner"
-msgstr ""
+msgstr "Skaner"
 
 #: src/performance_page/battery.rs:1087
 msgid "Camera"
-msgstr ""
+msgstr "Kamera"
 
 #: src/performance_page/battery.rs:1088
 msgid "Wearable"
-msgstr ""
+msgstr "Urządzenia do noszenia"
 
 #: src/performance_page/battery.rs:1089
 msgid "Toy"
-msgstr ""
+msgstr "Zabawka"
 
 #: src/performance_page/battery.rs:1090
 msgid "Generic bluetooth"
-msgstr ""
+msgstr "Urządzenie bluetooth"
 
 #: src/performance_page/battery.rs:1097
 msgid "Lithium Ion"
-msgstr ""
+msgstr "Litowo-jonowa"
 
 #: src/performance_page/battery.rs:1098
 msgid "Lithium Polymer"
-msgstr ""
+msgstr "Litowo-polimerowa"
 
 #: src/performance_page/battery.rs:1099
 msgid "Lithium Iron Phosphate"
-msgstr ""
+msgstr "Litowo-żelazowo-fosforanowa"
 
 #: src/performance_page/battery.rs:1100
 msgid "Lead Acid"
-msgstr ""
+msgstr "Akumulator kwasowo-ołowiowy"
 
 #: src/performance_page/battery.rs:1101
 msgid "Nickel Cadmium"
-msgstr ""
+msgstr "Niklowo-kadmowa"
 
 #: src/performance_page/battery.rs:1102
 msgid "Nickel Metal Hydride"
-msgstr ""
+msgstr "Niklowo-wodorkowy"
 
 #: src/performance_page/cpu.rs:533
 msgid ""
@@ -2602,25 +2600,21 @@ msgid "{}: {}"
 msgstr "{}: {}"
 
 #: src/performance_page/network.rs:42
-#, fuzzy
 msgctxt "network connection kind"
 msgid "Wired"
 msgstr "Przewodowe"
 
 #: src/performance_page/network.rs:43
-#, fuzzy
 msgctxt "network connection kind"
 msgid "Wireless"
 msgstr "Bezprzewodowe"
 
 #: src/performance_page/network.rs:44
-#, fuzzy
 msgctxt "network connection kind"
 msgid "Virtual"
-msgstr "Wirtualny"
+msgstr "Wirtualne"
 
 #: src/performance_page/network.rs:45
-#, fuzzy
 msgctxt "network connection kind"
 msgid "Other"
 msgstr "Inne"
@@ -2659,7 +2653,7 @@ msgstr "Ładowanie"
 
 #: src/preferences/apps_services_page.rs:87
 msgid "Only available in Tree View"
-msgstr ""
+msgstr "Dostępne wyłącznie w widoku drzewa"
 
 #: src/services_page/mod.rs:99
 #, rust-format
@@ -2716,55 +2710,60 @@ msgid ""
 "the Snap package. The wiki describes how to enable CPU power draw and fan "
 "readings on the host."
 msgstr ""
+"Mission Center jest instalowane jako pakiet Snap, który działa w środowisku "
+"izolowanym, w którym nie można zmieniać ustawień systemowych. W pakiecie "
+"Snap nie jest dostępna informacja o wykorzystaniu sieci przez poszczególne "
+"procesy. Na stronie wiki opisano, jak włączyć odczyty poboru mocy przez "
+"procesor i prędkości wentylatorów na komputerze hosta."
 
 #: src/first_run_dialog.rs:157
 #, rust-format
 msgid "The additional setup is unavailable: {}"
-msgstr ""
+msgstr "Dodatkowa konfiguracja jest niedostępna: {}"
 
 #: src/first_run_dialog.rs:295
-#, fuzzy
 msgid "Failed to Open Script"
-msgstr "Nie udało się wysunąć"
+msgstr "Nie udało się otworzyć skryptu"
 
 #: src/first_run_dialog.rs:298
-#, fuzzy
 msgid "Copy File Location"
-msgstr "Lokalizacja pliku"
+msgstr "Skopiuj lokalizację pliku"
 
 #: src/first_run_dialog.rs:313
 msgid "Additional Setup Reverted"
-msgstr ""
+msgstr "Cofnięto dodatkową konfigurację"
 
 #: src/first_run_dialog.rs:315
 msgid ""
 "Restart your computer at your earliest convenience to fully revert the "
 "changes."
 msgstr ""
+"W miarę możliwości uruchom ponownie komputer, aby całkowicie cofnąć "
+"wprowadzone zmiany."
 
 #: src/first_run_dialog.rs:323
 msgid "Restart Mission Center to apply changes?"
-msgstr ""
+msgstr "Czy należy ponownie uruchomić Mission Center, aby zastosować zmiany?"
 
 #: src/first_run_dialog.rs:325
 msgid "Success!"
-msgstr ""
+msgstr "Sukces!"
 
 #: src/first_run_dialog.rs:327
 msgid "Setup Finished With Warnings"
-msgstr ""
+msgstr "Konfiguracja zakończona z ostrzeżeniami"
 
 #: src/first_run_dialog.rs:348
 msgid "Revert Setup Script Failed"
-msgstr ""
+msgstr "Nie udało się przywrócić skryptu konfiguracyjnego"
 
 #: src/first_run_dialog.rs:350
 msgid "Setup Script Failed"
-msgstr ""
+msgstr "Błąd wykonania skryptu konfiguracyjnego"
 
 #: src/first_run_dialog.rs:357
 msgid "Copy Output"
-msgstr ""
+msgstr "Skopiuj wynik"
 
 #: src/application.rs:618
 msgid "translator-credits"
