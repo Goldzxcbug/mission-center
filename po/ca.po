@@ -8,8 +8,9 @@ msgstr ""
 "Project-Id-Version: missioncenter\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 11:51+0200\n"
-"PO-Revision-Date: 2026-07-19 07:52+0000\n"
-"Last-Translator: Jaime Muñoz Martín <jmmartin_5@outlook.com>\n"
+"PO-Revision-Date: 2026-12-05 12:52+0000\n"
+"Last-Translator: Jaime Muñoz Martín "
+"<kayron8@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Catalan <https://hosted.weblate.org/projects/mission-center/"
 "mission-center/ca/>\n"
 "Language: ca\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 
 #: data/io.missioncenter.MissionCenter.desktop.in:2
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:4
@@ -73,9 +74,8 @@ msgid "Monitor RAM and Swap usage"
 msgstr "Superviseu l'ús de la memòria RAM i memòria d'intercanvi"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:25
-#, fuzzy
 msgid "See a breakdown of how the memory is being used by the system"
-msgstr "Vegeu un desglossament de com el sistema utilitza la memòria"
+msgstr "Consulteu un desglossament de com el sistema utilitza la memòria"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:26
 msgid "Monitor Disk utilization and transfer rates"
@@ -111,6 +111,8 @@ msgstr "Superviseu els ventiladors del sistema"
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:35
 msgid "Monitor battery charge and see detailed battery information"
 msgstr ""
+"Superviseu la càrrega de la bateria i consulteu la informació detallada "
+"sobre la bateria"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:36
 msgid "See a breakdown of resource usage by app and process"
@@ -119,6 +121,7 @@ msgstr "Consulteu un desglossament de l'ús de recursos per aplicació i procés
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:37
 msgid "View and control system services using systemd or OpenRC"
 msgstr ""
+"Visualitzeu i controleu els serveis del sistema mitjançant systemd o l'OpenRC"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:38
 msgid "Supports a minified summary view for simple monitoring"
@@ -141,13 +144,14 @@ msgid ""
 "Per-process network monitoring requires manual setup, see the project wiki "
 "for more information"
 msgstr ""
+"La supervisió de la xarxa per procés requereix una configuració manual; "
+"consulteu la wiki del projecte per a més informació"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:46
-#, fuzzy
 msgid "Intel GPU monitoring is only supported for Broadwell and later GPUs"
 msgstr ""
 "La supervisió de la GPU d'Intel només és compatible amb les GPU Broadwell i "
-"posteriors. No admet la supervisió de VRAM, energia o temperatura"
+"posteriors"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:48
 msgid "Comments, suggestions, bug reports and contributions welcome"
@@ -157,51 +161,62 @@ msgstr ""
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:69
 msgid "Per-thread CPU utilization and detailed processor information"
-msgstr ""
+msgstr "Utilització de la CPU per fil i informació detallada del processador"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:73
 msgid "RAM and swap usage, memory composition and memory module details"
 msgstr ""
+"Ús de RAM i memòria d'intercanvi, composició de la memòria i detalls del "
+"mòdul de memòria"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:77
 msgid "Activity, transfer rates and capacity for each storage device"
 msgstr ""
+"Activitat, taxes de transferència i capacitat per a cada dispositiu "
+"d'emmagatzematge"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:82
 msgid "Ethernet throughput, with adapter, hardware address and IP details"
 msgstr ""
+"Rendiment d'Ethernet, amb adaptador, adreça de maquinari i detalls de l'IP"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:86
 msgid "Wi-Fi throughput, with signal strength, frequency and IP details"
 msgstr ""
+"Rendiment de la Wi-Fi, amb detalls sobre la intensitat del senyal, la "
+"freqüència i l'adreça IP"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:90
 msgid ""
 "GPU utilization, video encoding and decoding, memory usage and power draw"
 msgstr ""
+"Utilització de la GPU, codificació i decodificació de vídeo, ús de memòria i "
+"consum elèctric"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:94
 msgid "Fan speed and temperature history for every fan in the system"
 msgstr ""
+"Historial de la velocitat i la temperatura de cada ventilador del sistema"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:98
-#, fuzzy
 msgid "Resource usage broken down by running apps and processes"
-msgstr "Consulteu un desglossament de l'ús de recursos per aplicació i procés"
+msgstr "Ús de recursos desglossat per aplicacions i processos en execució"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:103
 msgid ""
 "System services tab, showing the list of running services and associated "
 "actions"
 msgstr ""
+"Pestanya de serveis del sistema, que mostra la llista de serveis en execució "
+"i les accions associades"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:108
 msgid "The CPU page using the dark color scheme"
-msgstr ""
+msgstr "La pàgina de la CPU amb l'esquema de colors fosc"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:113
 msgid "The disk page using the dark color scheme"
-msgstr ""
+msgstr "La pàgina del disc que utilitza l'esquema de colors fosc"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:46
 msgid "Which page is shown on application startup"
@@ -307,6 +322,8 @@ msgid ""
 "Show apps, processes and services as a tree, nesting child processes under "
 "their parents"
 msgstr ""
+"Mostra les aplicacions, els processos i els serveis en forma d'arbre, "
+"imbricant els processos fills sota els seus processos principals"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:145
 msgid "The column name by which the Apps page view is sorted"
@@ -751,14 +768,12 @@ msgid "Available"
 msgstr "Disponible"
 
 #: resources/ui/performance_page/memory_details.blp:136
-#, fuzzy
 msgid "Standby"
-msgstr "En repòs:"
+msgstr "En repòs"
 
 #: resources/ui/performance_page/memory_details.blp:170
-#, fuzzy
 msgid "Modified"
-msgstr "Modificat:"
+msgstr "Modificat"
 
 #: resources/ui/performance_page/memory_details.blp:204
 msgid "Cached"
@@ -851,9 +866,8 @@ msgid "Frequency:"
 msgstr "Freqüència:"
 
 #: resources/ui/performance_page/network_details.blp:328
-#, fuzzy
 msgid "Temperature:"
-msgstr "Temperatura"
+msgstr "Temperatura:"
 
 #: resources/ui/performance_page/network_details.blp:345
 msgid "Hardware address:"
@@ -984,9 +998,8 @@ msgid "Max PCI Express speed:"
 msgstr "Velocitat màxima del PCI Express:"
 
 #: resources/ui/performance_page/gpu_details.blp:614
-#, fuzzy
 msgid "Device address:"
-msgstr "Adreça IPv4:"
+msgstr "Adreça del dispositiu:"
 
 #: resources/ui/performance_page/disk_smart_failure_dialog.blp:25
 msgid "Failed To Get SMART Data"
@@ -1130,31 +1143,28 @@ msgid "Power input over "
 msgstr "Consum d'energia "
 
 #: resources/ui/performance_page/battery.blp:106
-#, fuzzy
 msgid "Power Output"
-msgstr "Encès:"
+msgstr "Potència de sortida"
 
 #: resources/ui/performance_page/battery.blp:125
 msgid "Battery Charge over past week"
-msgstr ""
+msgstr "Càrrega de la bateria durant l'última setmana"
 
 #: resources/ui/performance_page/battery_details.blp:54
-#, fuzzy
 msgid "Percentage"
-msgstr "Percentatge de PWM"
+msgstr "Percentatge"
 
 #: resources/ui/performance_page/battery_details.blp:78
 msgid "Energy"
-msgstr ""
+msgstr "Energia"
 
 #: resources/ui/performance_page/battery_details.blp:112
 msgid "Voltage"
-msgstr ""
+msgstr "Voltatge"
 
 #: resources/ui/performance_page/battery_details.blp:136
-#, fuzzy
 msgid "Power"
-msgstr "Consum d'energia"
+msgstr "Energia"
 
 #: resources/ui/performance_page/battery_details.blp:166
 #: resources/ui/table_view/service_details_dialog.blp:59
@@ -1162,53 +1172,48 @@ msgid "State"
 msgstr "Estat"
 
 #: resources/ui/performance_page/battery_details.blp:222
-#, fuzzy
 msgid "Charge Cycles"
-msgstr "Cicles de potència"
+msgstr "Cicles de càrrega"
 
 #: resources/ui/performance_page/battery_details.blp:299
-#, fuzzy
 msgid "Powering System:"
-msgstr "Sistema de finestres"
+msgstr "Sistema d'alimentació:"
 
 #: resources/ui/performance_page/battery_details.blp:317
 msgid "Technology:"
-msgstr ""
+msgstr "Tecnologia:"
 
 #: resources/ui/performance_page/battery_details.blp:354
 msgid "Energy Empty:"
-msgstr ""
+msgstr "Energia esgotada:"
 
 #: resources/ui/performance_page/battery_details.blp:372
 msgid "Energy Full:"
-msgstr ""
+msgstr "Energia al màxim:"
 
 #: resources/ui/performance_page/battery_details.blp:390
 msgid "Energy Full (design):"
-msgstr ""
+msgstr "Energia al màxim (disseny):"
 
 #: resources/ui/performance_page/battery_details.blp:408
 msgid "Voltage min (design):"
-msgstr ""
+msgstr "Voltatge mín. (disseny):"
 
 #: resources/ui/performance_page/battery_details.blp:426
 msgid "Voltage max (design):"
-msgstr ""
+msgstr "Voltatge màx. (disseny):"
 
 #: resources/ui/performance_page/battery_details.blp:444
-#, fuzzy
 msgid "Charge Threshold:"
-msgstr "Llindar de recanvi"
+msgstr "Llindar de càrrega:"
 
 #: resources/ui/performance_page/battery_details.blp:462
-#, fuzzy
 msgid "Charge Start Threshold:"
-msgstr "Llindar de recanvi"
+msgstr "Llindar d'inici de la càrrega:"
 
 #: resources/ui/performance_page/battery_details.blp:480
-#, fuzzy
 msgid "Charge End Threshold:"
-msgstr "Llindar de recanvi"
+msgstr "Llindar de finalització de la càrrega:"
 
 #: resources/ui/preferences/apps_services_page.blp:25
 msgid "Apps & Services"
@@ -1216,11 +1221,12 @@ msgstr "Aplicacions i serveis"
 
 #: resources/ui/preferences/apps_services_page.blp:30
 msgid "Tree View"
-msgstr ""
+msgstr "Vista en arbre"
 
 #: resources/ui/preferences/apps_services_page.blp:31
 msgid "Nest child processes under their parent app, process or service"
 msgstr ""
+"Agrupa els processos fills sota l'aplicació, el procés o el servei principal"
 
 #: resources/ui/preferences/apps_services_page.blp:35
 msgid "Merge Process Stats"
@@ -1577,22 +1583,20 @@ msgid "Show Services Page"
 msgstr "Mostra la pàgina de serveis"
 
 #: resources/ui/keyboard_shortcuts.blp:65
-#, fuzzy
 msgid "Show System Information"
-msgstr "Informació del _sistema"
+msgstr "Mostra la informació del sistema"
 
 #: resources/ui/keyboard_shortcuts.blp:70 resources/ui/window.blp:110
 msgid "Toggle Sidebar"
 msgstr "Commuta la barra lateral"
 
 #: resources/ui/keyboard_shortcuts.blp:75
-#, fuzzy
 msgid "Pause Updates"
-msgstr "Actualitzacions"
+msgstr "Pausa les actualitzacions"
 
 #: resources/ui/keyboard_shortcuts.blp:76
 msgid "Hold to pause"
-msgstr ""
+msgstr "Mantingeu premut per pausar-lo"
 
 #: resources/ui/keyboard_shortcuts.blp:85
 msgid "Copy Device Information"
@@ -1893,14 +1897,12 @@ msgid "Logs"
 msgstr "Registres"
 
 #: resources/ui/about_system_dialog.blp:33 resources/ui/window.blp:169
-#, fuzzy
 msgid "System Information"
-msgstr "Informació del _sistema"
+msgstr "Informació del sistema"
 
 #: resources/ui/about_system_dialog.blp:40
-#, fuzzy
 msgid "Copy All"
-msgstr "Replega-ho tot"
+msgstr "Copia-ho tot"
 
 #: resources/ui/about_system_dialog.blp:67
 msgid "Operating System Information"
@@ -1917,7 +1919,7 @@ msgstr "Informació del sistema operatiu"
 #: resources/ui/about_system_dialog.blp:322
 #: resources/ui/about_system_dialog.blp:352
 msgid "copy"
-msgstr ""
+msgstr "copia"
 
 #: resources/ui/about_system_dialog.blp:113
 #: resources/ui/about_system_dialog.blp:238
@@ -1955,13 +1957,15 @@ msgstr "Terminal virtual"
 
 #: resources/ui/first_run_dialog.blp:43
 msgid "Enabling Additional Values"
-msgstr ""
+msgstr "Habilitació de valors addicionals"
 
 #: resources/ui/first_run_dialog.blp:51
 msgid ""
 "CPU power draw, per-process network usage and fans may require additional "
 "setup"
 msgstr ""
+"El consum de potència de la CPU, l'ús de la xarxa per procés i els "
+"ventiladors poden requerir una configuració addicional"
 
 #: resources/ui/first_run_dialog.blp:61
 msgid ""
@@ -1969,19 +1973,21 @@ msgid ""
 "programs can abuse as a side channel to infer sensitive data (CVE-2020-8695 "
 "and CVE-2020-12912)."
 msgstr ""
+"La configuració fa que els comptadors d'energia de la CPU siguin llegibles "
+"per a tots els usuaris, fet que els programes poden aprofitar com a canal "
+"lateral per deduir dades sensibles (CVE-2020-8695 i CVE-2020-12912)."
 
 #: resources/ui/first_run_dialog.blp:86
-#, fuzzy
 msgid "Open Wiki"
-msgstr "Obre la _Wiki"
+msgstr "Obre la Wiki"
 
 #: resources/ui/first_run_dialog.blp:115
 msgid "Run Additional Setup"
-msgstr ""
+msgstr "Executa la configuració addicional"
 
 #: resources/ui/first_run_dialog.blp:128
 msgid "Running the additional setup"
-msgstr ""
+msgstr "Execució de la configuració addicional"
 
 #: resources/ui/first_run_dialog.blp:134
 #: src/performance_page/widgets/eject_failure_dialog.rs:157
@@ -1993,25 +1999,23 @@ msgstr "Tanca"
 
 #: resources/ui/first_run_dialog.blp:143
 msgid "Revert Additional Setup"
-msgstr ""
+msgstr "Reverteix la configuració addicional"
 
 #: resources/ui/first_run_dialog.blp:144
 msgid "View Script"
-msgstr ""
+msgstr "Veure l'script"
 
 #: resources/ui/first_run_dialog.blp:148
-#, fuzzy
 msgid "Copy Script Location"
-msgstr "Ubicació del fitxer"
+msgstr "Copia la ubicació de l'script"
 
 #: resources/ui/first_run_dialog.blp:149
 msgid "Copy Command"
-msgstr ""
+msgstr "Copia l'ordre"
 
 #: resources/ui/first_run_dialog.blp:150
-#, fuzzy
 msgid "Copy Revert Command"
-msgstr "Copia la informació del dispositiu"
+msgstr "Copia l'ordre de reversió"
 
 #: resources/ui/window.blp:46
 msgid "Enable All"
@@ -2267,8 +2271,8 @@ msgstr ""
 #: src/performance_page/widgets/partition_usage_item.rs:133
 msgid "Additional mount point:"
 msgid_plural "Additional mount points:"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Punt de muntatge addicional:"
+msgstr[1] "Punts de muntatge addicionals:"
 
 #: src/performance_page/widgets/smart_sata_dialog_row.rs:104
 #, rust-format
@@ -2306,16 +2310,16 @@ msgstr "Bateria {}"
 
 #: src/performance_page/battery.rs:467 src/performance_page/battery.rs:677
 msgid "Time to Full"
-msgstr ""
+msgstr "Temps per carregar-se completament"
 
 #: src/performance_page/battery.rs:471
 msgid "Time to Empty"
-msgstr ""
+msgstr "Temps per buidar-se"
 
 #. 2nd bit is firmware controlled
 #: src/performance_page/battery.rs:501
 msgid "Firmware"
-msgstr ""
+msgstr "Microprogramari"
 
 #: src/performance_page/battery.rs:582 src/performance_page/cpu.rs:553
 #: src/performance_page/fan.rs:298 src/performance_page/gpu.rs:593
@@ -2324,151 +2328,147 @@ msgstr "No compatible"
 
 #: src/performance_page/battery.rs:1049
 msgid "Charging"
-msgstr ""
+msgstr "Carregant"
 
 #: src/performance_page/battery.rs:1050
 msgid "Discharging"
-msgstr ""
+msgstr "Descarregant"
 
 #: src/performance_page/battery.rs:1051
 msgid "Empty"
-msgstr ""
+msgstr "Buida"
 
 #: src/performance_page/battery.rs:1052
 msgid "Full"
-msgstr ""
+msgstr "Carregada"
 
 #: src/performance_page/battery.rs:1063
 msgid "LinePower"
-msgstr ""
+msgstr "Alimentació de línia"
 
 #: src/performance_page/battery.rs:1065
 msgid "UPS"
-msgstr ""
+msgstr "SAI"
 
 #: src/performance_page/battery.rs:1066
 msgid "Monitor"
-msgstr ""
+msgstr "Monitor"
 
 #: src/performance_page/battery.rs:1067
 msgid "Mouse"
-msgstr ""
+msgstr "Ratolí"
 
 #: src/performance_page/battery.rs:1068
-#, fuzzy
 msgid "Keyboard"
-msgstr "Dreceres de teclat"
+msgstr "Teclat"
 
 #: src/performance_page/battery.rs:1069
-#, fuzzy
 msgid "PDA"
 msgstr "PID"
 
 #: src/performance_page/battery.rs:1070
 msgid "Phone"
-msgstr ""
+msgstr "Telèfon"
 
 #: src/performance_page/battery.rs:1071
 msgid "Media player"
-msgstr ""
+msgstr "Reproductor multimèdia"
 
 #: src/performance_page/battery.rs:1072
-#, fuzzy
 msgid "Tablet"
-msgstr "Habilitat"
+msgstr "Tauleta"
 
 #: src/performance_page/battery.rs:1073
 msgid "Computer"
-msgstr ""
+msgstr "Ordinador"
 
 #: src/performance_page/battery.rs:1074
 msgid "Gaming Input"
-msgstr ""
+msgstr "Entrada per a videojocs"
 
 #: src/performance_page/battery.rs:1075
 msgid "Pen"
-msgstr ""
+msgstr "Memòria USB"
 
 #: src/performance_page/battery.rs:1076
 msgid "Touchpad"
-msgstr ""
+msgstr "Panell tàctil"
 
 #: src/performance_page/battery.rs:1077
 msgid "Modem"
-msgstr ""
+msgstr "Mòdem"
 
 #: src/performance_page/battery.rs:1079
 msgid "Headset"
-msgstr ""
+msgstr "Auriculars amb micròfon"
 
 #: src/performance_page/battery.rs:1080
 msgid "Speakers"
-msgstr ""
+msgstr "Altaveus"
 
 #: src/performance_page/battery.rs:1081
 msgid "Headphones"
-msgstr ""
+msgstr "Auriculars"
 
 #: src/performance_page/battery.rs:1082
 msgid "Video"
-msgstr ""
+msgstr "Vídeo"
 
 #: src/performance_page/battery.rs:1083
-#, fuzzy
 msgid "Other Audio"
-msgstr "Altres"
+msgstr "Altre àudio"
 
 #: src/performance_page/battery.rs:1084
 msgid "Remote Control"
-msgstr ""
+msgstr "Control remot"
 
 #: src/performance_page/battery.rs:1085
 msgid "Printer"
-msgstr ""
+msgstr "Impressora"
 
 #: src/performance_page/battery.rs:1086
 msgid "Scanner"
-msgstr ""
+msgstr "Escàner"
 
 #: src/performance_page/battery.rs:1087
 msgid "Camera"
-msgstr ""
+msgstr "Càmera"
 
 #: src/performance_page/battery.rs:1088
 msgid "Wearable"
-msgstr ""
+msgstr "Dispositiu vestible"
 
 #: src/performance_page/battery.rs:1089
 msgid "Toy"
-msgstr ""
+msgstr "Joguina"
 
 #: src/performance_page/battery.rs:1090
 msgid "Generic bluetooth"
-msgstr ""
+msgstr "Bluetooth genèric"
 
 #: src/performance_page/battery.rs:1097
 msgid "Lithium Ion"
-msgstr ""
+msgstr "Ions de liti"
 
 #: src/performance_page/battery.rs:1098
 msgid "Lithium Polymer"
-msgstr ""
+msgstr "Polímer de liti"
 
 #: src/performance_page/battery.rs:1099
 msgid "Lithium Iron Phosphate"
-msgstr ""
+msgstr "Fosfat de liti i ferro"
 
 #: src/performance_page/battery.rs:1100
 msgid "Lead Acid"
-msgstr ""
+msgstr "Plom-àcid"
 
 #: src/performance_page/battery.rs:1101
 msgid "Nickel Cadmium"
-msgstr ""
+msgstr "Níquel-cadmi"
 
 #: src/performance_page/battery.rs:1102
 msgid "Nickel Metal Hydride"
-msgstr ""
+msgstr "Níquel-hidrur metàl·lic"
 
 #: src/performance_page/cpu.rs:533
 msgid ""
@@ -2599,25 +2599,21 @@ msgid "{}: {}"
 msgstr "{}: {}"
 
 #: src/performance_page/network.rs:42
-#, fuzzy
 msgctxt "network connection kind"
 msgid "Wired"
 msgstr "Cablejada"
 
 #: src/performance_page/network.rs:43
-#, fuzzy
 msgctxt "network connection kind"
 msgid "Wireless"
 msgstr "Sense fils"
 
 #: src/performance_page/network.rs:44
-#, fuzzy
 msgctxt "network connection kind"
 msgid "Virtual"
 msgstr "Virtual"
 
 #: src/performance_page/network.rs:45
-#, fuzzy
 msgctxt "network connection kind"
 msgid "Other"
 msgstr "Altres"
@@ -2656,7 +2652,7 @@ msgstr "Carregant"
 
 #: src/preferences/apps_services_page.rs:87
 msgid "Only available in Tree View"
-msgstr ""
+msgstr "Només disponible en la vista d'arbre"
 
 #: src/services_page/mod.rs:99
 #, rust-format
@@ -2711,55 +2707,60 @@ msgid ""
 "the Snap package. The wiki describes how to enable CPU power draw and fan "
 "readings on the host."
 msgstr ""
+"El Mission Center s'instal·la com a paquet Snap, el qual s'executa en un "
+"entorn aïllat (*sandbox*) que no pot modificar la configuració del sistema. "
+"En el paquet Snap, no està disponible la informació sobre l'ús de la xarxa "
+"per a cada procés. La wiki explica com habilitar la visualització del consum "
+"energètic de la CPU i les lectures dels ventiladors a l'amfitrió."
 
 #: src/first_run_dialog.rs:157
 #, rust-format
 msgid "The additional setup is unavailable: {}"
-msgstr ""
+msgstr "La configuració addicional no està disponible: {}"
 
 #: src/first_run_dialog.rs:295
-#, fuzzy
 msgid "Failed to Open Script"
-msgstr "No s'ha pogut expulsar"
+msgstr "No s'ha pogut obrir l'script"
 
 #: src/first_run_dialog.rs:298
-#, fuzzy
 msgid "Copy File Location"
-msgstr "Ubicació del fitxer"
+msgstr "Copia la ubicació del fitxer"
 
 #: src/first_run_dialog.rs:313
 msgid "Additional Setup Reverted"
-msgstr ""
+msgstr "Configuració addicional revertida"
 
 #: src/first_run_dialog.rs:315
 msgid ""
 "Restart your computer at your earliest convenience to fully revert the "
 "changes."
 msgstr ""
+"Reinicieu l'ordinador tan aviat com pugueu per revertir completament els "
+"canvis."
 
 #: src/first_run_dialog.rs:323
 msgid "Restart Mission Center to apply changes?"
-msgstr ""
+msgstr "Voleu reiniciar el Mission Center per aplicar els canvis?"
 
 #: src/first_run_dialog.rs:325
 msgid "Success!"
-msgstr ""
+msgstr "Èxit!"
 
 #: src/first_run_dialog.rs:327
 msgid "Setup Finished With Warnings"
-msgstr ""
+msgstr "Configuració finalitzada amb advertències"
 
 #: src/first_run_dialog.rs:348
 msgid "Revert Setup Script Failed"
-msgstr ""
+msgstr "Ha fallat el script de reversió de la configuració"
 
 #: src/first_run_dialog.rs:350
 msgid "Setup Script Failed"
-msgstr ""
+msgstr "Ha fallat l'script d'instal·lació"
 
 #: src/first_run_dialog.rs:357
 msgid "Copy Output"
-msgstr ""
+msgstr "Copia el resultat"
 
 #: src/application.rs:618
 msgid "translator-credits"
