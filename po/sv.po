@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: missioncenter\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 11:51+0200\n"
-"PO-Revision-Date: 2026-12-06 10:41+0000\n"
+"PO-Revision-Date: 2026-12-06 10:46+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/mission-center/"
@@ -1103,7 +1103,7 @@ msgstr "Cpufreq-drivrutin:"
 
 #: resources/ui/performance_page/cpu_details.blp:386
 msgid "Cpufreq governor:"
-msgstr "CPU-frekvensreglerare:"
+msgstr "Reglerare för processorfrekvens:"
 
 #: resources/ui/performance_page/cpu_details.blp:401
 msgid "Power preference:"
@@ -1341,7 +1341,7 @@ msgstr "Annat"
 
 #: resources/ui/preferences/performance_page.blp:97
 msgid "Bluetooth, InfiniBand, WWAN"
-msgstr "Bluetooth, InfiniBand, WWAN"
+msgstr "Bluetooth, InfiniBand och WWAN"
 
 #: resources/ui/preferences/performance_page.blp:102
 msgid "Show GPU Information"
@@ -2114,7 +2114,7 @@ msgstr "Ansluten"
 
 #: src/performance_page/widgets/smart_data_dialog.rs:135
 msgid "Offline"
-msgstr "Frånkopplad"
+msgstr "Ej ansluten"
 
 #: src/performance_page/widgets/smart_data_dialog.rs:142
 msgid "FAILING"
@@ -2126,7 +2126,7 @@ msgstr "Tidigare fel"
 
 #: src/performance_page/widgets/smart_data_dialog.rs:149
 msgid "Ok"
-msgstr "OK"
+msgstr "Felfri"
 
 #: src/performance_page/widgets/smart_data_dialog.rs:197
 msgid "Percent Used"
