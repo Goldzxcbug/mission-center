@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: missioncenter\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 11:51+0200\n"
-"PO-Revision-Date: 2026-12-06 10:24+0000\n"
+"PO-Revision-Date: 2026-12-06 10:41+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/mission-center/"
@@ -30,7 +30,8 @@ msgid ""
 "Task manager;Resource monitor;System monitor;Processor;Processes;Performance "
 "monitor;CPU;GPU;Disc;Disk;Memory;Network;Utilisation;Utilization;Service;Services;Service "
 "Manager;Service List;System Services;User Services;systemd;systemctl"
-msgstr "Aktivitetshanterare;Resursövervakare;Systemövervakare;Processor;Processer;Prestandaövervakare;CPU;GPU;Skiva;Disk;Minne;Nätverk;Användning;Användning;Tjänst;Tjänster;Tjänstehanterare;Tjänstelista;Systemtjänster;Användartjänster;systemd;systemctl"
+msgstr ""
+"Aktivitetshanterare;Resursövervakare;Systemövervakare;Processor;Processer;Prestandaövervakare;CPU;GPU;Skiva;Disk;Minne;Nätverk;Resursåtgång;Resursanvändning;Tjänst;Tjänster;Tjänstehanterare;Tjänstelista;Systemtjänster;Användartjänster;systemd;systemctl"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:6
 msgid "Mission Center Developers"
@@ -61,17 +62,16 @@ msgid ""
 "See system process, thread, and handle count, uptime, clock speed (base and "
 "current), cache sizes"
 msgstr ""
-"Se systemets process-, tråd- och referensantal, drifttid, klockfrekvens "
-"(basfrekvens och aktuell frekvens) samt cachestorlekar"
+"Se antal systemprocesser, trådar och resurshandtag, drifttid, klockfrekvens "
+"(grundfrekvens och aktuell frekvens) samt cachestorlekar"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:24
 msgid "Monitor RAM and Swap usage"
 msgstr "Övervaka användningen av RAM och växlingsutrymme"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:25
-#, fuzzy
 msgid "See a breakdown of how the memory is being used by the system"
-msgstr "Se en uppdelning av hur minnet används i systemet"
+msgstr "Se hur systemets minne används, uppdelat efter typ"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:26
 msgid "Monitor Disk utilization and transfer rates"
@@ -96,9 +96,9 @@ msgid ""
 "Monitor overall GPU usage, video encoder and decoder usage, memory usage and "
 "power consumption, powered by the popular NVTOP project"
 msgstr ""
-"Övervaka den totala GPU-användningen, användningen av videokodare och "
-"-avkodare, minnesanvändningen och strömförbrukningen, med hjälp av det "
-"populära NVTOP-projektet"
+"Övervaka GPU:ns totala belastning, videokodning och avkodning, "
+"minnesanvändning och effektförbrukning med hjälp av det populära NVTOP-"
+"projektet"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:34
 msgid "Monitor system fans"
@@ -106,7 +106,7 @@ msgstr "Övervaka systemfläktar"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:35
 msgid "Monitor battery charge and see detailed battery information"
-msgstr "Övervaka batteriets laddning och visa detaljerad batteriinformation."
+msgstr "Övervaka batteriets laddning och visa detaljerad batteriinformation"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:36
 msgid "See a breakdown of resource usage by app and process"
@@ -114,7 +114,7 @@ msgstr "Se en översikt över resursanvändningen per app och process"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:37
 msgid "View and control system services using systemd or OpenRC"
-msgstr ""
+msgstr "Visa och hantera systemtjänster med systemd eller OpenRC"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:38
 msgid "Supports a minified summary view for simple monitoring"
@@ -137,13 +137,13 @@ msgid ""
 "Per-process network monitoring requires manual setup, see the project wiki "
 "for more information"
 msgstr ""
+"Nätverksövervakning per process kräver manuell konfiguration; läs mer i "
+"projektets wiki"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:46
-#, fuzzy
 msgid "Intel GPU monitoring is only supported for Broadwell and later GPUs"
 msgstr ""
-"Övervakning av Intel-GPU:er stöds endast för Broadwell och senare, och "
-"saknar stöd för övervakning av VRAM, strömförbrukning eller temperatur"
+"Intel-GPU-övervakning stöds endast för Broadwell-generationen och senare"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:48
 msgid "Comments, suggestions, bug reports and contributions welcome"
@@ -151,55 +151,62 @@ msgstr "Kommentarer, förslag, felrapporter och bidrag är välkomna"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:69
 msgid "Per-thread CPU utilization and detailed processor information"
-msgstr ""
+msgstr "Processoranvändning per tråd och detaljerad processorinformation"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:73
 msgid "RAM and swap usage, memory composition and memory module details"
 msgstr ""
+"Användning av RAM och växlingsminne, minnessammansättning och information om "
+"minnesmoduler"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:77
 msgid "Activity, transfer rates and capacity for each storage device"
-msgstr ""
+msgstr "Aktivitet, överföringshastigheter och kapacitet för varje lagringsenhet"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:82
 msgid "Ethernet throughput, with adapter, hardware address and IP details"
 msgstr ""
+"Ethernettrafik med information om nätverkskort, maskinvaruadress och IP-"
+"adress"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:86
 msgid "Wi-Fi throughput, with signal strength, frequency and IP details"
-msgstr ""
+msgstr "Wi-Fi-trafik med signalstyrka, frekvens och IP-adress"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:90
 msgid ""
 "GPU utilization, video encoding and decoding, memory usage and power draw"
 msgstr ""
+"GPU-användning, videokodning och avkodning, minnesanvändning och "
+"effektförbrukning"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:94
 msgid "Fan speed and temperature history for every fan in the system"
-msgstr ""
+msgstr "Fläkthastighet och temperaturhistorik för alla fläktar i systemet"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:98
-#, fuzzy
 msgid "Resource usage broken down by running apps and processes"
-msgstr "Se en översikt över resursanvändningen per app och process"
+msgstr "Resursanvändning uppdelad per aktiv app och process"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:103
 msgid ""
 "System services tab, showing the list of running services and associated "
 "actions"
 msgstr ""
+"Fliken Systemtjänster visar en lista över aktiva tjänster och tillhörande "
+"åtgärder"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:108
 msgid "The CPU page using the dark color scheme"
-msgstr ""
+msgstr "Processorsidan med mörkt färgschema"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:113
 msgid "The disk page using the dark color scheme"
-msgstr ""
+msgstr "Disksidan med mörkt färgschema"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:46
 msgid "Which page is shown on application startup"
-msgstr "Vilken sida visas när programmet startas"
+msgstr "Vilken sida som visas när programmet startar"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:51
 msgid "Interface Style"
@@ -207,7 +214,7 @@ msgstr "Utseende"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:52
 msgid "If light or dark interface style should be used"
-msgstr "Om ljust eller mörkt utseende ska användas"
+msgstr "Om ljust eller mörkt gränssnitt ska användas"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:58
 msgid "DEPRECATED! NO LONGER IN USE!"
@@ -223,7 +230,7 @@ msgstr ""
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:70
 msgid "How many points should be displayed on each chart?"
-msgstr "Hur många punkter borde visas på varje diagram?"
+msgstr "Hur många datapunkter ska visas i varje diagram?"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:75
 msgid "Whether or not to use bits or bytes (default) for memory"
@@ -236,13 +243,14 @@ msgstr "Om bas 10 eller bas 2 (standard) ska användas för minne"
 #: data/io.missioncenter.MissionCenter.gschema.xml:85
 msgid "Whether or not to use bits or bytes (default) for drive speed + size"
 msgstr ""
-"Om bitar eller byte (standard) ska användas för diskhastighet- och storlek"
+"Om bitar eller byte (standard) ska användas för diskens hastighet och storlek"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:90
 msgid ""
 "Whether or not to use base-10 or base-2 (default) for drive speed + size"
 msgstr ""
-"Om bas 10 eller bas 2 (standard) ska användas för diskhastighet- och storlek"
+"Om bas 10 eller bas 2 (standard) ska användas för diskens hastighet och "
+"storlek"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:95
 msgid "Whether or not to use bits (default) or Bytes for network speed"
@@ -256,14 +264,15 @@ msgstr "Om bas 10 (standard) eller bas 2 ska användas för nätverkshastighet"
 msgid ""
 "Whether to set graph max to interface max (false) or the max observed (true)"
 msgstr ""
-"Om grafens maxvärde ska ställas in till gränssnittets maxvärde (false) eller "
-"det högsta observerade värdet (true)"
+"Om grafens maxvärde ska följa gränssnittets maxvärde (false) eller det "
+"högsta uppmätta värdet (true)"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:110
 #: resources/ui/preferences/apps_services_page.blp:36
 msgid "Parent and child process stats are shown individually or merged upwards"
 msgstr ""
-"Statistik för föräldra- och barnprocesser visas separat eller sammanställd"
+"Statistik för överordnade och underordnade processer visas separat eller "
+"slås ihop uppåt i processträdet"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:115
 msgid "Column sorting is persisted across app restarts"
@@ -271,7 +280,7 @@ msgstr "Kolumnsortering bevaras vid programomstart"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:120
 msgid "Column order is persisted across app restarts"
-msgstr "Kolumnsortering bevaras vid programomstart"
+msgstr "Kolumnordningen bevaras när programmet startas om"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:125
 msgid ""
@@ -282,7 +291,7 @@ msgstr ""
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:130
 msgid "Show a separator between each column in the Apps view"
-msgstr "Visa en avgränsare mellan varje kolumn på appsidan"
+msgstr "Visa en avgränsare mellan kolumnerna i appvyn"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:135
 msgid "Gray out values that equal zero in the Apps view"
@@ -293,30 +302,32 @@ msgid ""
 "Show apps, processes and services as a tree, nesting child processes under "
 "their parents"
 msgstr ""
+"Visa appar, processer och tjänster i en trädvy med underordnade processer "
+"grupperade under sina överordnade processer"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:145
 msgid "The column name by which the Apps page view is sorted"
-msgstr "Kolumnnamnet som appsidan sorteras efter"
+msgstr "Kolumnen som appvyn sorteras efter"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:150
 msgid "The sorting direction of the Apps page view"
-msgstr "Sorteringsriktningen på appsidan"
+msgstr "Sorteringsriktningen i appvyn"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:155
 msgid "The order of columns in the Apps page view"
-msgstr "Kolumnordningen på appsidan"
+msgstr "Kolumnordningen i appvyn"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:160
 msgid "The column name by which the Services page view is sorted"
-msgstr "Kolumnnamnet som tjänstesidan sorteras efter"
+msgstr "Kolumnen som tjänstevyn sorteras efter"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:165
 msgid "The sorting direction of the Services page view"
-msgstr "Sorteringsriktningen på tjänstesidan"
+msgstr "Sorteringsriktningen i tjänstevyn"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:170
 msgid "The order of columns in the Services page view"
-msgstr "Kolumnordningen på tjänstesidan"
+msgstr "Kolumnordningen i tjänstevyn"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:176
 msgid "Which graph is shown on the CPU performance page"
@@ -422,8 +433,8 @@ msgid ""
 "Per-device visibility overrides (semicolon-separated name:show or name:hide "
 "entries)"
 msgstr ""
-"Åsidosättningar av synlighet per enhet (semikolonseparerade poster i "
-"formatet namn:show eller namn:hide)"
+"Åsidosättningar av synlighet per enhet (semikolonavgränsade poster med "
+"formatet name:show eller name:hide)"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:307
 msgid "If it's your first time running Mission Center"
@@ -445,7 +456,7 @@ msgstr "Kunde inte mata ut"
 
 #: resources/ui/performance_page/disk_eject_failure_row.blp:51
 msgid "Kill"
-msgstr "Avsluta"
+msgstr "Tvångsavsluta"
 
 #: resources/ui/performance_page/memory_info_tooltip.blp:31
 msgid "In Use:"
@@ -453,11 +464,11 @@ msgstr "Används:"
 
 #: resources/ui/performance_page/memory_info_tooltip.blp:36
 msgid "Modified:"
-msgstr "Modifierad:"
+msgstr "Ändrat:"
 
 #: resources/ui/performance_page/memory_info_tooltip.blp:41
 msgid "Standby:"
-msgstr "Vänteläge:"
+msgstr "Vilande:"
 
 #: resources/ui/performance_page/memory_info_tooltip.blp:46
 msgid "Free:"
@@ -485,11 +496,11 @@ msgstr "100 %"
 
 #: resources/ui/performance_page/cpu.blp:167
 msgid "Change _Top Graph To"
-msgstr "Ändra _övre graf till"
+msgstr "Ändra översta _grafen till"
 
 #: resources/ui/performance_page/cpu.blp:170
 msgid "Overall U_tilization"
-msgstr "Övergripande a_nvändning"
+msgstr "Total a_nvändning"
 
 #: resources/ui/performance_page/cpu.blp:175
 msgid "Logical _Processors"
@@ -505,13 +516,13 @@ msgstr "Alla trådar _staplade"
 
 #: resources/ui/performance_page/cpu.blp:191
 msgid "Change B_ottom Graph To"
-msgstr "Ändra _nedre graf till"
+msgstr "Ändra _nedre grafen till"
 
 #: resources/ui/performance_page/cpu.blp:194
 #: resources/ui/performance_page/gpu.blp:219
 #: resources/ui/performance_page/gpu.blp:253
 msgid "_Power Draw"
-msgstr "_Strömförbrukning"
+msgstr "_Effektförbrukning"
 
 #: resources/ui/performance_page/cpu.blp:199
 #: resources/ui/performance_page/gpu.blp:229
@@ -631,7 +642,7 @@ msgstr "_Batteri"
 #: resources/ui/performance_page/network.blp:155
 #: resources/ui/performance_page/battery.blp:208
 msgid "_Copy"
-msgstr "_Kopia"
+msgstr "_Kopiera"
 
 #: resources/ui/performance_page/disk.blp:66
 msgid "Show SMART Data"
@@ -682,7 +693,7 @@ msgstr "Minnesanvändning under "
 
 #: resources/ui/performance_page/gpu.blp:206
 msgid "Change Middle Graph To"
-msgstr "Ändra mellersta graf till"
+msgstr "Ändra _mellersta grafen till"
 
 #: resources/ui/performance_page/gpu.blp:209
 #: resources/ui/performance_page/gpu.blp:243
@@ -701,7 +712,7 @@ msgstr "_Klockfrekvenser"
 
 #: resources/ui/performance_page/gpu.blp:240
 msgid "Change Bottom Graph To"
-msgstr "Ändra nedre graf till"
+msgstr "Ändra nedre grafen till"
 
 #: resources/ui/performance_page/memory.blp:41
 #: resources/ui/table_view/table_view.blp:59
@@ -712,7 +723,7 @@ msgstr "Minne"
 
 #: resources/ui/performance_page/memory.blp:123
 msgid "Swap usage over "
-msgstr "Växlingsfilsanvändning under "
+msgstr "Användning av växlingsutrymme över "
 
 #: resources/ui/performance_page/memory.blp:171
 msgid "Memory composition"
@@ -724,7 +735,7 @@ msgstr "Visa minnesfördelning"
 
 #: resources/ui/performance_page/memory.blp:199
 msgid "Show Swap Usage"
-msgstr "Visa växlingsfilsanvändning"
+msgstr "Visa användning av växlingsutrymme"
 
 #: resources/ui/performance_page/memory_details.blp:58
 msgid "In use"
@@ -735,14 +746,12 @@ msgid "Available"
 msgstr "Tillgängligt"
 
 #: resources/ui/performance_page/memory_details.blp:136
-#, fuzzy
 msgid "Standby"
-msgstr "Vänteläge:"
+msgstr "Vilande"
 
 #: resources/ui/performance_page/memory_details.blp:170
-#, fuzzy
 msgid "Modified"
-msgstr "Modifierad:"
+msgstr "Ändrat"
 
 #: resources/ui/performance_page/memory_details.blp:204
 msgid "Cached"
@@ -788,7 +797,7 @@ msgstr "Typ:"
 
 #: resources/ui/performance_page/network.blp:148
 msgid "Network Se_ttings"
-msgstr "Nätverksin_ställningar"
+msgstr "Nätverks_inställningar"
 
 #: resources/ui/performance_page/network_details.blp:63
 msgid "Receive"
@@ -835,9 +844,8 @@ msgid "Frequency:"
 msgstr "Frekvens:"
 
 #: resources/ui/performance_page/network_details.blp:328
-#, fuzzy
 msgid "Temperature:"
-msgstr "Temperatur"
+msgstr "Temperatur:"
 
 #: resources/ui/performance_page/network_details.blp:345
 msgid "Hardware address:"
@@ -922,7 +930,7 @@ msgstr "Klockfrekvens"
 #: resources/ui/performance_page/gpu_details.blp:146
 #: resources/ui/performance_page/cpu_details.blp:106
 msgid "Power Draw"
-msgstr "Strömförbrukning"
+msgstr "Effektförbrukning"
 
 #: resources/ui/performance_page/gpu_details.blp:211
 #: src/performance_page/gpu.rs:807
@@ -968,9 +976,8 @@ msgid "Max PCI Express speed:"
 msgstr "Maximal PCI Express-hastighet:"
 
 #: resources/ui/performance_page/gpu_details.blp:614
-#, fuzzy
 msgid "Device address:"
-msgstr "IPv4-adress:"
+msgstr "Enhetsadress:"
 
 #: resources/ui/performance_page/disk_smart_failure_dialog.blp:25
 msgid "Failed To Get SMART Data"
@@ -1060,11 +1067,11 @@ msgstr "Drifttid"
 
 #: resources/ui/performance_page/cpu_details.blp:251
 msgid "Base Speed:"
-msgstr "Bashastighet:"
+msgstr "Grundfrekvens:"
 
 #: resources/ui/performance_page/cpu_details.blp:266
 msgid "Sockets:"
-msgstr "Socklar:"
+msgstr "Processorsocklar:"
 
 #: resources/ui/performance_page/cpu_details.blp:281
 msgid "Virtual processors:"
@@ -1096,7 +1103,7 @@ msgstr "Cpufreq-drivrutin:"
 
 #: resources/ui/performance_page/cpu_details.blp:386
 msgid "Cpufreq governor:"
-msgstr "Cpufreq-guvernör:"
+msgstr "CPU-frekvensreglerare:"
 
 #: resources/ui/performance_page/cpu_details.blp:401
 msgid "Power preference:"
@@ -1109,36 +1116,32 @@ msgid "Battery"
 msgstr "Batteri"
 
 #: resources/ui/performance_page/battery.blp:62
-#, fuzzy
 msgid "Power input over "
-msgstr "Strömförbrukning under "
+msgstr "Effekttillförsel under "
 
 #: resources/ui/performance_page/battery.blp:106
-#, fuzzy
 msgid "Power Output"
-msgstr "Drifttid:"
+msgstr "Uteffekt"
 
 #: resources/ui/performance_page/battery.blp:125
 msgid "Battery Charge over past week"
-msgstr ""
+msgstr "Batteriladdning under den senaste veckan"
 
 #: resources/ui/performance_page/battery_details.blp:54
-#, fuzzy
 msgid "Percentage"
-msgstr "PWM-procent"
+msgstr "Procent"
 
 #: resources/ui/performance_page/battery_details.blp:78
 msgid "Energy"
-msgstr ""
+msgstr "Energi"
 
 #: resources/ui/performance_page/battery_details.blp:112
 msgid "Voltage"
-msgstr ""
+msgstr "Spänning"
 
 #: resources/ui/performance_page/battery_details.blp:136
-#, fuzzy
 msgid "Power"
-msgstr "Strömförbrukning"
+msgstr "Effekt"
 
 #: resources/ui/performance_page/battery_details.blp:166
 #: resources/ui/table_view/service_details_dialog.blp:59
@@ -1146,53 +1149,48 @@ msgid "State"
 msgstr "Status"
 
 #: resources/ui/performance_page/battery_details.blp:222
-#, fuzzy
 msgid "Charge Cycles"
-msgstr "Strömcykler"
+msgstr "Laddningscykler"
 
 #: resources/ui/performance_page/battery_details.blp:299
-#, fuzzy
 msgid "Powering System:"
-msgstr "Fönstersystem"
+msgstr "Strömförsörjer systemet:"
 
 #: resources/ui/performance_page/battery_details.blp:317
 msgid "Technology:"
-msgstr ""
+msgstr "Teknik:"
 
 #: resources/ui/performance_page/battery_details.blp:354
 msgid "Energy Empty:"
-msgstr ""
+msgstr "Energi vid urladdat batteri:"
 
 #: resources/ui/performance_page/battery_details.blp:372
 msgid "Energy Full:"
-msgstr ""
+msgstr "Energi vid fulladdat batteri:"
 
 #: resources/ui/performance_page/battery_details.blp:390
 msgid "Energy Full (design):"
-msgstr ""
+msgstr "Energi vid fulladdat batteri (konstruktionsvärde):"
 
 #: resources/ui/performance_page/battery_details.blp:408
 msgid "Voltage min (design):"
-msgstr ""
+msgstr "Lägsta spänning (konstruktionsvärde):"
 
 #: resources/ui/performance_page/battery_details.blp:426
 msgid "Voltage max (design):"
-msgstr ""
+msgstr "Högsta spänning (konstruktionsvärde):"
 
 #: resources/ui/performance_page/battery_details.blp:444
-#, fuzzy
 msgid "Charge Threshold:"
-msgstr "Gränsvärde för reservkapacitet"
+msgstr "Laddningsgräns:"
 
 #: resources/ui/performance_page/battery_details.blp:462
-#, fuzzy
 msgid "Charge Start Threshold:"
-msgstr "Gränsvärde för reservkapacitet"
+msgstr "Nedre laddningsgräns:"
 
 #: resources/ui/performance_page/battery_details.blp:480
-#, fuzzy
 msgid "Charge End Threshold:"
-msgstr "Gränsvärde för reservkapacitet"
+msgstr "Övre laddningsgräns:"
 
 #: resources/ui/preferences/apps_services_page.blp:25
 msgid "Apps & Services"
@@ -1200,11 +1198,13 @@ msgstr "Appar och tjänster"
 
 #: resources/ui/preferences/apps_services_page.blp:30
 msgid "Tree View"
-msgstr ""
+msgstr "Trädvy"
 
 #: resources/ui/preferences/apps_services_page.blp:31
 msgid "Nest child processes under their parent app, process or service"
 msgstr ""
+"Gruppera underordnade processer under den överordnade appen, processen eller "
+"tjänsten"
 
 #: resources/ui/preferences/apps_services_page.blp:35
 msgid "Merge Process Stats"
@@ -1554,29 +1554,27 @@ msgstr "Visa prestandasidan"
 
 #: resources/ui/keyboard_shortcuts.blp:55
 msgid "Show Apps Page"
-msgstr "Visa appsidan"
+msgstr "Visa sidan Appar"
 
 #: resources/ui/keyboard_shortcuts.blp:60
 msgid "Show Services Page"
-msgstr "Visa tjänstesidan"
+msgstr "Visa sidan Tjänster"
 
 #: resources/ui/keyboard_shortcuts.blp:65
-#, fuzzy
 msgid "Show System Information"
-msgstr "_Systeminformation"
+msgstr "Visa _systeminformation"
 
 #: resources/ui/keyboard_shortcuts.blp:70 resources/ui/window.blp:110
 msgid "Toggle Sidebar"
 msgstr "Växla sidofält"
 
 #: resources/ui/keyboard_shortcuts.blp:75
-#, fuzzy
 msgid "Pause Updates"
-msgstr "Uppdateringar"
+msgstr "Pausa uppdateringar"
 
 #: resources/ui/keyboard_shortcuts.blp:76
 msgid "Hold to pause"
-msgstr ""
+msgstr "Håll ned för att pausa"
 
 #: resources/ui/keyboard_shortcuts.blp:85
 msgid "Copy Device Information"
@@ -1592,7 +1590,7 @@ msgstr "Välj en enhet"
 
 #: resources/ui/keyboard_shortcuts.blp:101
 msgid "Apps Page"
-msgstr "Appsida"
+msgstr "Appar"
 
 #: resources/ui/keyboard_shortcuts.blp:104
 #: resources/ui/keyboard_shortcuts.blp:133 resources/ui/window.blp:164
@@ -1614,7 +1612,7 @@ msgstr "Visa detaljdialog"
 
 #: resources/ui/keyboard_shortcuts.blp:130
 msgid "Services Page"
-msgstr "Tjänstesida"
+msgstr "Tjänster"
 
 #: resources/ui/keyboard_shortcuts.blp:143
 msgid "Start Service"
@@ -1700,7 +1698,7 @@ msgstr "Fortsätt (CONT)"
 
 #: resources/ui/table_view/table_view.blp:141
 msgid "Hangup (HUP)"
-msgstr "Lägg på (HUP)"
+msgstr "Avsluta anslutning (HUP)"
 
 #: resources/ui/table_view/table_view.blp:146
 msgid "Interrupt (INT)"
@@ -1716,11 +1714,11 @@ msgstr "Döda (KILL)"
 
 #: resources/ui/table_view/table_view.blp:161
 msgid "User 1 (USR1)"
-msgstr "Användare 1 (USR1)"
+msgstr "Användarsignal 1 (USR1)"
 
 #: resources/ui/table_view/table_view.blp:166
 msgid "User 2 (USR2)"
-msgstr "Användare 2 (USR2)"
+msgstr "Användarsignal 2 (USR2)"
 
 #: resources/ui/table_view/table_view.blp:174
 #: resources/ui/table_view/table_view.blp:200
@@ -1870,21 +1868,19 @@ msgstr "Grupp"
 
 #: resources/ui/table_view/service_details_dialog.blp:335
 msgid "File Location"
-msgstr "Filplats"
+msgstr "Filsökväg"
 
 #: resources/ui/table_view/service_details_dialog.blp:358
 msgid "Logs"
 msgstr "Loggar"
 
 #: resources/ui/about_system_dialog.blp:33 resources/ui/window.blp:169
-#, fuzzy
 msgid "System Information"
-msgstr "_Systeminformation"
+msgstr "Systeminformation"
 
 #: resources/ui/about_system_dialog.blp:40
-#, fuzzy
 msgid "Copy All"
-msgstr "Fäll ihop alla"
+msgstr "Kopiera allt"
 
 #: resources/ui/about_system_dialog.blp:67
 msgid "Operating System Information"
@@ -1901,7 +1897,7 @@ msgstr "Operativsystem"
 #: resources/ui/about_system_dialog.blp:322
 #: resources/ui/about_system_dialog.blp:352
 msgid "copy"
-msgstr ""
+msgstr "Kopiera"
 
 #: resources/ui/about_system_dialog.blp:113
 #: resources/ui/about_system_dialog.blp:238
@@ -1939,13 +1935,15 @@ msgstr "Virtuell terminal"
 
 #: resources/ui/first_run_dialog.blp:43
 msgid "Enabling Additional Values"
-msgstr ""
+msgstr "Aktivera fler värden"
 
 #: resources/ui/first_run_dialog.blp:51
 msgid ""
 "CPU power draw, per-process network usage and fans may require additional "
 "setup"
 msgstr ""
+"Effektförbrukning för processorn, nätverksanvändning per process och fläktar "
+"kan kräva ytterligare konfiguration"
 
 #: resources/ui/first_run_dialog.blp:61
 msgid ""
@@ -1953,19 +1951,21 @@ msgid ""
 "programs can abuse as a side channel to infer sensitive data (CVE-2020-8695 "
 "and CVE-2020-12912)."
 msgstr ""
+"Konfigurationen gör processorns energiräknare läsbara för alla användare. "
+"Program kan missbruka detta som en sidokanal för att få fram känsliga "
+"uppgifter (CVE-2020-8695 och CVE-2020-12912)."
 
 #: resources/ui/first_run_dialog.blp:86
-#, fuzzy
 msgid "Open Wiki"
 msgstr "Öppna _wikin"
 
 #: resources/ui/first_run_dialog.blp:115
 msgid "Run Additional Setup"
-msgstr ""
+msgstr "Kör ytterligare konfiguration"
 
 #: resources/ui/first_run_dialog.blp:128
 msgid "Running the additional setup"
-msgstr ""
+msgstr "Kör den ytterligare konfigurationen"
 
 #: resources/ui/first_run_dialog.blp:134
 #: src/performance_page/widgets/eject_failure_dialog.rs:157
@@ -1977,25 +1977,23 @@ msgstr "Stäng"
 
 #: resources/ui/first_run_dialog.blp:143
 msgid "Revert Additional Setup"
-msgstr ""
+msgstr "Återställ den ytterligare konfigurationen"
 
 #: resources/ui/first_run_dialog.blp:144
 msgid "View Script"
-msgstr ""
+msgstr "Visa skript"
 
 #: resources/ui/first_run_dialog.blp:148
-#, fuzzy
 msgid "Copy Script Location"
-msgstr "Filplats"
+msgstr "Kopiera sökvägen till skriptet"
 
 #: resources/ui/first_run_dialog.blp:149
 msgid "Copy Command"
-msgstr ""
+msgstr "Kopiera kommandot"
 
 #: resources/ui/first_run_dialog.blp:150
-#, fuzzy
 msgid "Copy Revert Command"
-msgstr "Kopiera enhetsinformation"
+msgstr "Kopiera återställningskommandot"
 
 #: resources/ui/window.blp:46
 msgid "Enable All"
@@ -2068,8 +2066,8 @@ msgstr[1] "{} aktiva appar"
 #, rust-format
 msgid "{} Running Process"
 msgid_plural "{} Running Processes"
-msgstr[0] "{} aktiv tjänst"
-msgstr[1] "{} aktiva tjänster"
+msgstr[0] "{} aktiv process"
+msgstr[1] "{} aktiva processer"
 
 #: src/performance_page/widgets/eject_failure_dialog.rs:158
 #: src/first_run_dialog.rs:357
@@ -2104,11 +2102,11 @@ msgstr "Okänd"
 
 #: src/performance_page/widgets/smart_data_dialog.rs:130
 msgid "Pre-Fail"
-msgstr "Innan fel"
+msgstr "Förvarning om fel"
 
 #: src/performance_page/widgets/smart_data_dialog.rs:131
 msgid "Old-Age"
-msgstr "Hög ålder"
+msgstr "Slitage"
 
 #: src/performance_page/widgets/smart_data_dialog.rs:134
 msgid "Online"
@@ -2120,15 +2118,15 @@ msgstr "Frånkopplad"
 
 #: src/performance_page/widgets/smart_data_dialog.rs:142
 msgid "FAILING"
-msgstr "FELAR"
+msgstr "UNDERKÄND"
 
 #: src/performance_page/widgets/smart_data_dialog.rs:147
 msgid "Failed in the past"
-msgstr "Problem tidigare"
+msgstr "Tidigare fel"
 
 #: src/performance_page/widgets/smart_data_dialog.rs:149
 msgid "Ok"
-msgstr "Ok"
+msgstr "OK"
 
 #: src/performance_page/widgets/smart_data_dialog.rs:197
 msgid "Percent Used"
@@ -2197,7 +2195,7 @@ msgstr "Antal poster i felloggen"
 
 #: src/performance_page/widgets/smart_data_dialog.rs:305
 msgid "Power Cycles"
-msgstr "Strömcykler"
+msgstr "Startcykler"
 
 #: src/performance_page/widgets/mem_composition_widget.rs:280
 #, rust-format
@@ -2208,7 +2206,7 @@ msgid ""
 msgstr ""
 "Används ({})\n"
 "\n"
-"Minne som används av operativsystemet och aktiva applikationer"
+"Minne som används av operativsystemet och aktiva appar"
 
 #: src/performance_page/widgets/mem_composition_widget.rs:310
 #, rust-format
@@ -2242,16 +2240,16 @@ msgid ""
 "Memory that is not currently in use, and that will be repurposed first when "
 "the operating system, drivers, or applications need more memory"
 msgstr ""
-"Fri ({})\n"
+"Ledigt ({})\n"
 "\n"
-"Minne som inte används, och som återanvänds först när operativsystemet, "
-"drivrutiner eller applikationer behöver mer minne"
+"Minne som inte används och som först tas i anspråk när operativsystemet, "
+"drivrutiner eller appar behöver mer minne"
 
 #: src/performance_page/widgets/partition_usage_item.rs:133
 msgid "Additional mount point:"
 msgid_plural "Additional mount points:"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Ytterligare monteringspunkt:"
+msgstr[1] "Ytterligare monteringspunkter:"
 
 #: src/performance_page/widgets/smart_sata_dialog_row.rs:104
 #, rust-format
@@ -2277,9 +2275,8 @@ msgid "{}%"
 msgstr "{} %"
 
 #: src/performance_page/battery.rs:377
-#, fuzzy
 msgid "Percentage over "
-msgstr "PWM-procent"
+msgstr "Procent över "
 
 #: src/performance_page/battery.rs:419 src/performance_page/mod.rs:1577
 #: src/performance_page/mod.rs:2145
@@ -2289,16 +2286,16 @@ msgstr "Batteri {}"
 
 #: src/performance_page/battery.rs:467 src/performance_page/battery.rs:677
 msgid "Time to Full"
-msgstr ""
+msgstr "Tid tills batteriet är fulladdat"
 
 #: src/performance_page/battery.rs:471
 msgid "Time to Empty"
-msgstr ""
+msgstr "Tid tills batteriet är urladdat"
 
 #. 2nd bit is firmware controlled
 #: src/performance_page/battery.rs:501
 msgid "Firmware"
-msgstr ""
+msgstr "Fast programvara"
 
 #: src/performance_page/battery.rs:582 src/performance_page/cpu.rs:553
 #: src/performance_page/fan.rs:298 src/performance_page/gpu.rs:593
@@ -2307,151 +2304,147 @@ msgstr "Stöds inte"
 
 #: src/performance_page/battery.rs:1049
 msgid "Charging"
-msgstr ""
+msgstr "Laddas"
 
 #: src/performance_page/battery.rs:1050
 msgid "Discharging"
-msgstr ""
+msgstr "Laddas ur"
 
 #: src/performance_page/battery.rs:1051
 msgid "Empty"
-msgstr ""
+msgstr "Urladdat"
 
 #: src/performance_page/battery.rs:1052
 msgid "Full"
-msgstr ""
+msgstr "Fulladdat"
 
 #: src/performance_page/battery.rs:1063
 msgid "LinePower"
-msgstr ""
+msgstr "Nätström"
 
 #: src/performance_page/battery.rs:1065
 msgid "UPS"
-msgstr ""
+msgstr "UPS"
 
 #: src/performance_page/battery.rs:1066
 msgid "Monitor"
-msgstr ""
+msgstr "Bildskärm"
 
 #: src/performance_page/battery.rs:1067
 msgid "Mouse"
-msgstr ""
+msgstr "Mus"
 
 #: src/performance_page/battery.rs:1068
-#, fuzzy
 msgid "Keyboard"
-msgstr "Tangentbordsgenvägar"
+msgstr "Tangentbord"
 
 #: src/performance_page/battery.rs:1069
-#, fuzzy
 msgid "PDA"
-msgstr "PID"
+msgstr "Handdator"
 
 #: src/performance_page/battery.rs:1070
 msgid "Phone"
-msgstr ""
+msgstr "Telefon"
 
 #: src/performance_page/battery.rs:1071
 msgid "Media player"
-msgstr ""
+msgstr "Mediespelare"
 
 #: src/performance_page/battery.rs:1072
-#, fuzzy
 msgid "Tablet"
-msgstr "Aktiverad"
+msgstr "Surfplatta"
 
 #: src/performance_page/battery.rs:1073
 msgid "Computer"
-msgstr ""
+msgstr "Dator"
 
 #: src/performance_page/battery.rs:1074
 msgid "Gaming Input"
-msgstr ""
+msgstr "Spelkontroll"
 
 #: src/performance_page/battery.rs:1075
 msgid "Pen"
-msgstr ""
+msgstr "Penna"
 
 #: src/performance_page/battery.rs:1076
 msgid "Touchpad"
-msgstr ""
+msgstr "Pekplatta"
 
 #: src/performance_page/battery.rs:1077
 msgid "Modem"
-msgstr ""
+msgstr "Modem"
 
 #: src/performance_page/battery.rs:1079
 msgid "Headset"
-msgstr ""
+msgstr "Headset"
 
 #: src/performance_page/battery.rs:1080
 msgid "Speakers"
-msgstr ""
+msgstr "Högtalare"
 
 #: src/performance_page/battery.rs:1081
 msgid "Headphones"
-msgstr ""
+msgstr "Hörlurar"
 
 #: src/performance_page/battery.rs:1082
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 #: src/performance_page/battery.rs:1083
-#, fuzzy
 msgid "Other Audio"
-msgstr "Annat"
+msgstr "Annan ljudenhet"
 
 #: src/performance_page/battery.rs:1084
 msgid "Remote Control"
-msgstr ""
+msgstr "Fjärrkontroll"
 
 #: src/performance_page/battery.rs:1085
 msgid "Printer"
-msgstr ""
+msgstr "Skrivare"
 
 #: src/performance_page/battery.rs:1086
 msgid "Scanner"
-msgstr ""
+msgstr "Skanner"
 
 #: src/performance_page/battery.rs:1087
 msgid "Camera"
-msgstr ""
+msgstr "Kamera"
 
 #: src/performance_page/battery.rs:1088
 msgid "Wearable"
-msgstr ""
+msgstr "Kroppsburen enhet"
 
 #: src/performance_page/battery.rs:1089
 msgid "Toy"
-msgstr ""
+msgstr "Leksak"
 
 #: src/performance_page/battery.rs:1090
 msgid "Generic bluetooth"
-msgstr ""
+msgstr "Generisk Bluetooth-enhet"
 
 #: src/performance_page/battery.rs:1097
 msgid "Lithium Ion"
-msgstr ""
+msgstr "Litiumjon"
 
 #: src/performance_page/battery.rs:1098
 msgid "Lithium Polymer"
-msgstr ""
+msgstr "Litiumpolymer"
 
 #: src/performance_page/battery.rs:1099
 msgid "Lithium Iron Phosphate"
-msgstr ""
+msgstr "Litiumjärnfosfat"
 
 #: src/performance_page/battery.rs:1100
 msgid "Lead Acid"
-msgstr ""
+msgstr "Blyackumulator"
 
 #: src/performance_page/battery.rs:1101
 msgid "Nickel Cadmium"
-msgstr ""
+msgstr "Nickelkadmium"
 
 #: src/performance_page/battery.rs:1102
 msgid "Nickel Metal Hydride"
-msgstr ""
+msgstr "Nickelmetallhydrid"
 
 #: src/performance_page/cpu.rs:533
 msgid ""
@@ -2582,25 +2575,21 @@ msgid "{}: {}"
 msgstr "{}: {}"
 
 #: src/performance_page/network.rs:42
-#, fuzzy
 msgctxt "network connection kind"
 msgid "Wired"
-msgstr "Trådbundet"
+msgstr "Trådbunden"
 
 #: src/performance_page/network.rs:43
-#, fuzzy
 msgctxt "network connection kind"
 msgid "Wireless"
-msgstr "Trådlöst"
+msgstr "Trådlös"
 
 #: src/performance_page/network.rs:44
-#, fuzzy
 msgctxt "network connection kind"
 msgid "Virtual"
-msgstr "Virtuellt"
+msgstr "Virtuell"
 
 #: src/performance_page/network.rs:45
-#, fuzzy
 msgctxt "network connection kind"
 msgid "Other"
 msgstr "Annat"
@@ -2639,7 +2628,7 @@ msgstr "Läser in"
 
 #: src/preferences/apps_services_page.rs:87
 msgid "Only available in Tree View"
-msgstr ""
+msgstr "Endast tillgängligt i trädvyn"
 
 #: src/services_page/mod.rs:99
 #, rust-format
@@ -2694,55 +2683,58 @@ msgid ""
 "the Snap package. The wiki describes how to enable CPU power draw and fan "
 "readings on the host."
 msgstr ""
+"Mission Center är installerat som ett Snap-paket som körs i en sandlåda och "
+"inte kan ändra systeminställningar. Nätverksanvändning per process är inte "
+"tillgänglig i Snap-paketet. I wikin beskrivs hur du aktiverar avläsning av "
+"processorns effektförbrukning och fläkthastigheter på värddatorn."
 
 #: src/first_run_dialog.rs:157
 #, rust-format
 msgid "The additional setup is unavailable: {}"
-msgstr ""
+msgstr "Den ytterligare konfigurationen är inte tillgänglig: {}"
 
 #: src/first_run_dialog.rs:295
-#, fuzzy
 msgid "Failed to Open Script"
-msgstr "Kunde inte mata ut"
+msgstr "Det gick inte att öppna skriptet"
 
 #: src/first_run_dialog.rs:298
-#, fuzzy
 msgid "Copy File Location"
-msgstr "Filplats"
+msgstr "Kopiera filsökvägen"
 
 #: src/first_run_dialog.rs:313
 msgid "Additional Setup Reverted"
-msgstr ""
+msgstr "Den ytterligare konfigurationen har återställts"
 
 #: src/first_run_dialog.rs:315
 msgid ""
 "Restart your computer at your earliest convenience to fully revert the "
 "changes."
 msgstr ""
+"Starta om datorn så snart det passar för att återställa ändringarna helt."
 
 #: src/first_run_dialog.rs:323
 msgid "Restart Mission Center to apply changes?"
-msgstr ""
+msgstr "Vill du starta om Mission Center för att tillämpa ändringarna?"
 
 #: src/first_run_dialog.rs:325
 msgid "Success!"
-msgstr ""
+msgstr "Klart!"
 
 #: src/first_run_dialog.rs:327
 msgid "Setup Finished With Warnings"
-msgstr ""
+msgstr "Konfigurationen slutfördes med varningar"
 
 #: src/first_run_dialog.rs:348
 msgid "Revert Setup Script Failed"
-msgstr ""
+msgstr "Återställningsskriptet misslyckades"
 
 #: src/first_run_dialog.rs:350
 msgid "Setup Script Failed"
-msgstr ""
+msgstr "Konfigurationsskriptet misslyckades"
 
 #: src/first_run_dialog.rs:357
 msgid "Copy Output"
-msgstr ""
+msgstr "Kopiera utdata"
 
 #: src/application.rs:618
 msgid "translator-credits"
