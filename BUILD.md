@@ -24,7 +24,7 @@ Mission Center can be built natively for your host OS or packaged as an AppImage
 **Build instructions**
 
 Note: A native build requires, at least, GLib 2.88, GTK 4.22 and libadwaita 1.9. That means ArchLinux >= 20260501,
-Fedora >= 44, Ubuntu >= 26.04.
+Fedora >= 44, Ubuntu >= 26.04, openSUSE Tumbleweed.
 
 ```bash
 # The build needs the Git submodules, so clone with `--recursive`
@@ -33,6 +33,9 @@ cd mission-center
 
 # On Ubuntu 26.04 all dependencies, except for the Rust toolchain, can be installed with:
 sudo apt install blueprint-compiler build-essential cmake curl desktop-file-utils gettext git libadwaita-1-dev libdrm-dev libgbm-dev libudev-dev meson pkg-config
+
+# On openSUSE Tumbleweed they can be installed with:
+sudo zypper install blueprint-compiler gcc gcc-c++ make cmake curl desktop-file-utils gettext-tools git libadwaita-devel libdrm-devel libgbm-devel systemd-devel meson pkg-config
 
 BUILD_ROOT="$(pwd)/build-meson-debug"
 
