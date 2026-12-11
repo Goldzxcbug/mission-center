@@ -55,6 +55,9 @@ pub use magpie_types::memory::{Memory, MemoryDevice};
 use magpie_types::network::connections_response;
 use magpie_types::network::connections_response::ConnectionList;
 pub use magpie_types::network::Connection;
+use magpie_types::npus::npus_response;
+use magpie_types::npus::npus_response::NpuList;
+pub use magpie_types::npus::Npu;
 use magpie_types::processes::processes_response;
 use magpie_types::processes::processes_response::process_map::NetworkStatsError;
 use magpie_types::processes::processes_response::ProcessMap;
@@ -84,6 +87,7 @@ type BatteriesResponse = battery_response::Response;
 type GpusResponse = gpus_response::Response;
 type MemoryResponse = memory_response::Response;
 type ConnectionsResponse = connections_response::Response;
+type NpusResponse = npus_response::Response;
 type ProcessesResponse = processes_response::Response;
 type ServicesResponse = services_response::Response;
 type ScriptResponse = script_response::Response;
@@ -918,6 +922,21 @@ impl Client {
             FansResponse::Fans,
             FansResponse::Error,
             |mut fans: FanList| { std::mem::take(&mut fans.fans) }
+        )
+    }
+
+    pub fn npus_info(&self) -> Vec<Npu> {
+        let mut socket = self.socket.borrow_mut();
+
+        let response = make_request(ipc::req_get_npus(), &mut socket, self.socket_addr.as_ref())
+            .and_then(|response| response.body);
+
+        parse_response!(
+            response,
+            ResponseBody::Npus,
+            NpusResponse::Npus,
+            NpusResponse::Error,
+            |mut npus: NpuList| { std::mem::take(&mut npus.npus) }
         )
     }
 

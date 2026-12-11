@@ -35,7 +35,7 @@ use crate::application::{BASE_INTERVAL, INTERVAL_STEP};
 
 pub use client::{
     App, Battery, Client, Connection, Cpu, Disk, DiskKind, ErrorEjectFailed, Fan, Gpu, Memory,
-    MemoryDevice, Process, ScriptName, ScriptRunResult, ScriptStatus, Service, SmartData,
+    MemoryDevice, Npu, Process, ScriptName, ScriptRunResult, ScriptStatus, Service, SmartData,
 };
 use magpie_types::about::About;
 
@@ -162,6 +162,7 @@ pub struct Readings {
     pub network_connections: HashMap<String, Connection>,
     pub gpus: HashMap<String, Gpu>,
     pub fans: Vec<Fan>,
+    pub npus: Vec<Npu>,
     pub batteries: Vec<Battery>,
 
     pub running_apps: HashMap<String, App>,
@@ -184,6 +185,7 @@ impl Readings {
             network_connections: Default::default(),
             gpus: HashMap::new(),
             fans: vec![],
+            npus: vec![],
             batteries: vec![],
 
             running_apps: HashMap::new(),
@@ -759,6 +761,7 @@ impl MagpieClient {
             mem_info: magpie.memory(),
             mem_devices: magpie.memory_devices(),
             fans: magpie.fans_info(),
+            npus: magpie.npus_info(),
             batteries: magpie.batteries_info(),
             network_connections: magpie.network_connections(),
             user_services: magpie.user_services(),
@@ -781,6 +784,7 @@ impl MagpieClient {
                 mem_devices: std::mem::take(&mut readings.mem_devices),
                 disks_info: std::mem::take(&mut readings.disks_info),
                 fans: std::mem::take(&mut readings.fans),
+                npus: std::mem::take(&mut readings.npus),
                 batteries: std::mem::take(&mut readings.batteries),
                 network_connections: std::mem::take(&mut readings.network_connections),
                 gpus: std::mem::take(&mut readings.gpus),
@@ -888,6 +892,14 @@ impl MagpieClient {
             );
 
             let timer = std::time::Instant::now();
+            readings.npus = magpie.npus_info();
+            g_debug!(
+                "MissionCenter::Perf",
+                "NPUs info load took: {:?}",
+                timer.elapsed()
+            );
+
+            let timer = std::time::Instant::now();
             readings.batteries = magpie.batteries_info();
             g_debug!(
                 "MissionCenter::Perf",
@@ -948,6 +960,7 @@ impl MagpieClient {
                     mem_devices: readings.mem_devices.clone(),
                     disks_info: std::mem::take(&mut readings.disks_info),
                     fans: std::mem::take(&mut readings.fans),
+                    npus: std::mem::take(&mut readings.npus),
                     batteries: std::mem::take(&mut readings.batteries),
                     network_connections: std::mem::take(&mut readings.network_connections),
                     gpus: std::mem::take(&mut readings.gpus),
