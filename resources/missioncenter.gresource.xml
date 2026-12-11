@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gresources>
     <gresource prefix="/io/missioncenter/MissionCenter/icons/scalable/actions/">
+        <file preprocess="xml-stripblanks">app-background-symbolic.svg</file>
         <file preprocess="xml-stripblanks">application-x-executable.svg</file>
         <file preprocess="xml-stripblanks">arrow-circular-top-right-symbolic.svg</file>
         <file preprocess="xml-stripblanks">check-plain-symbolic.svg</file>
