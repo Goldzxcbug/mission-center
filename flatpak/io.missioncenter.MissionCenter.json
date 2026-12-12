@@ -300,9 +300,9 @@
             },
             {
               "type": "archive",
-              "url": "https://github.com/Syllo/nvtop/archive/71094a9f7dfbfe7cbe9faebfdf055e580a034283.tar.gz",
-              "sha256": "a6f3df5615aa69853bb13b5b9641d6620944f05827d092eb16395c04377f88de",
-              "dest": "nvtop-71094a9f7dfbfe7cbe9faebfdf055e580a034283"
+              "url": "https://github.com/Syllo/nvtop/archive/d189acfae5d9a14d2c5522f417c35038a5a86443.tar.gz",
+              "sha256": "4b9a706b0cb78d0039b59fa1bd6c9ab21b180e3439929a8358e274c7e693b6c6",
+              "dest": "nvtop-d189acfae5d9a14d2c5522f417c35038a5a86443"
             },
             {
               "type": "shell",
