@@ -9,7 +9,7 @@ Mission Center can be built natively for your host OS or packaged as an AppImage
 | Dependency                 | Comment             | Minimum Version |
 |----------------------------|---------------------|----------------:|
 | Meson                      |                     |           1.0.2 |
-| Rust                       |                     |            1.96 |
+| Rust                       |                     |            1.98 |
 | CMake                      |                     |            3.15 |
 | Python3                    |                     |            3.10 |
 | Blueprint Compiler         |                     |          0.19.0 |
