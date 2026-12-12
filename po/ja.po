@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: missioncenter\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 11:51+0200\n"
-"PO-Revision-Date: 2026-08-21 02:52+0000\n"
-"Last-Translator: Dacchiii <dacchihii@gmail.com>\n"
+"PO-Revision-Date: 2026-12-12 12:07+0000\n"
+"Last-Translator: Dacchiii <dacchiii@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/mission-center/"
 "mission-center/ja/>\n"
 "Language: ja\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.9.dev0\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: data/io.missioncenter.MissionCenter.desktop.in:2
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:4
@@ -140,6 +140,8 @@ msgid ""
 "Per-process network monitoring requires manual setup, see the project wiki "
 "for more information"
 msgstr ""
+"プロセス単位のネットワーク監視には手動での設定が必要です。詳しくは、"
+"プロジェクトのWikiをご覧ください"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:46
 #, fuzzy
@@ -158,28 +160,30 @@ msgstr ""
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:73
 msgid "RAM and swap usage, memory composition and memory module details"
-msgstr ""
+msgstr "メモリとスワップの使用量、メモリの構成とメモリモジュールの詳細"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:77
 msgid "Activity, transfer rates and capacity for each storage device"
-msgstr ""
+msgstr "アクティビティ、転送速度と各ストレージデバイスの空き容量"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:82
 msgid "Ethernet throughput, with adapter, hardware address and IP details"
-msgstr ""
+msgstr "アダプター、ハードウェアアドレスとIP詳細によるEthernetスループット"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:86
 msgid "Wi-Fi throughput, with signal strength, frequency and IP details"
-msgstr ""
+msgstr "信号強度、周波数とIP詳細によるWi-Fiスループット"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:90
 msgid ""
 "GPU utilization, video encoding and decoding, memory usage and power draw"
 msgstr ""
+"GPUの稼働率、ビデオのエンコーディングとデコーディング、メモリの使用量と消費電"
+"力"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:94
 msgid "Fan speed and temperature history for every fan in the system"
-msgstr ""
+msgstr "システムにおける全てのファンの速度と温度の履歴"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:98
 #, fuzzy
@@ -190,15 +194,15 @@ msgstr "アプリとプロセスのリソース使用率の確認"
 msgid ""
 "System services tab, showing the list of running services and associated "
 "actions"
-msgstr ""
+msgstr "実行中のサービスと関連するアクションのリストを表示するシステムサービスタブ"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:108
 msgid "The CPU page using the dark color scheme"
-msgstr ""
+msgstr "ダークカラースキーマを用いたCPUページ"
 
 #: data/io.missioncenter.MissionCenter.metainfo.xml.in:113
 msgid "The disk page using the dark color scheme"
-msgstr ""
+msgstr "ダークカラースキーマを用いたディスクページ"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:46
 msgid "Which page is shown on application startup"
@@ -257,6 +261,8 @@ msgstr "ネットワーク速度に10進数（デフォルト）を使用する�
 msgid ""
 "Whether to set graph max to interface max (false) or the max observed (true)"
 msgstr ""
+"グラフの最大値をインターフェースの最大に設定する（false）か観測最大値に設定す"
+"る（true）か"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:110
 #: resources/ui/preferences/apps_services_page.blp:36
@@ -290,6 +296,8 @@ msgid ""
 "Show apps, processes and services as a tree, nesting child processes under "
 "their parents"
 msgstr ""
+"アプリケーションやプロセス、サービスを、子プロセスを親プロセスの下にネストし"
+"たツリーとして表示する"
 
 #: data/io.missioncenter.MissionCenter.gschema.xml:145
 #, fuzzy
@@ -1122,7 +1130,7 @@ msgstr "電源設定:"
 #: src/performance_page/battery.rs:421 src/performance_page/battery.rs:1064
 #: src/performance_page/mod.rs:1579 src/performance_page/mod.rs:2147
 msgid "Battery"
-msgstr ""
+msgstr "バッテリー"
 
 #: resources/ui/performance_page/battery.blp:62
 #, fuzzy
@@ -1136,7 +1144,7 @@ msgstr "電源投入"
 
 #: resources/ui/performance_page/battery.blp:125
 msgid "Battery Charge over past week"
-msgstr ""
+msgstr "過去の週の充電"
 
 #: resources/ui/performance_page/battery_details.blp:54
 #, fuzzy
@@ -1145,11 +1153,11 @@ msgstr "PWM パーセンテージ"
 
 #: resources/ui/performance_page/battery_details.blp:78
 msgid "Energy"
-msgstr ""
+msgstr "エネルギー"
 
 #: resources/ui/performance_page/battery_details.blp:112
 msgid "Voltage"
-msgstr ""
+msgstr "電圧"
 
 #: resources/ui/performance_page/battery_details.blp:136
 #, fuzzy
@@ -1163,15 +1171,15 @@ msgstr "状態"
 
 #: resources/ui/performance_page/battery_details.blp:222
 msgid "Charge Cycles"
-msgstr ""
+msgstr "充電サイクル回数"
 
 #: resources/ui/performance_page/battery_details.blp:299
 msgid "Powering System:"
-msgstr ""
+msgstr "電力系統："
 
 #: resources/ui/performance_page/battery_details.blp:317
 msgid "Technology:"
-msgstr ""
+msgstr "技術："
 
 #: resources/ui/performance_page/battery_details.blp:354
 msgid "Energy Empty:"
@@ -1179,19 +1187,19 @@ msgstr ""
 
 #: resources/ui/performance_page/battery_details.blp:372
 msgid "Energy Full:"
-msgstr ""
+msgstr "最大容量："
 
 #: resources/ui/performance_page/battery_details.blp:390
 msgid "Energy Full (design):"
-msgstr ""
+msgstr "最大容量（設計時）："
 
 #: resources/ui/performance_page/battery_details.blp:408
 msgid "Voltage min (design):"
-msgstr ""
+msgstr "最小電圧（設計時）："
 
 #: resources/ui/performance_page/battery_details.blp:426
 msgid "Voltage max (design):"
-msgstr ""
+msgstr "最大電圧（設定時）："
 
 #: resources/ui/performance_page/battery_details.blp:444
 #, fuzzy
