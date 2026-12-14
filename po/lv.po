@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: missioncenter\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 11:51+0200\n"
-"PO-Revision-Date: 2026-12-14 07:03+0000\n"
+"PO-Revision-Date: 2026-12-14 07:59+0000\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://hosted.weblate.org/projects/mission-center/"
 "mission-center/lv/>\n"
@@ -861,7 +861,7 @@ msgstr "SMART dati"
 
 #: resources/ui/performance_page/disk_smart_data_dialog.blp:57
 msgid "Last Updated:"
-msgstr "Pēdējoreiz atjaunināts:"
+msgstr "Kopš atjaunināšanas:"
 
 #: resources/ui/performance_page/disk_smart_data_dialog.blp:69
 msgid "Powered On:"
@@ -2078,7 +2078,7 @@ msgstr "Nobeigt visus"
 #: src/performance_page/widgets/smart_data_dialog.rs:95
 #, rust-format
 msgid "{} ago"
-msgstr "{} atpakaļ"
+msgstr "{}"
 
 #: src/performance_page/widgets/smart_data_dialog.rs:98
 #: src/performance_page/widgets/partition_usage_item.rs:168
