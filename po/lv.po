@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: missioncenter\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-11-25 11:51+0200\n"
-"PO-Revision-Date: 2026-12-14 07:59+0000\n"
+"PO-Revision-Date: 2026-12-14 08:33+0000\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://hosted.weblate.org/projects/mission-center/"
 "mission-center/lv/>\n"
@@ -2156,7 +2156,7 @@ msgstr "Laiks kritiskajā temperatūrā"
 #: src/performance_page/widgets/smart_data_dialog.rs:256
 #: src/performance_page/widgets/smart_data_dialog.rs:313
 msgid "Control Busy Time"
-msgstr "Kontroliera aizņemtības laiks"
+msgstr "Kontrollera aizņemtības laiks"
 
 #: src/performance_page/widgets/smart_data_dialog.rs:264
 msgid "Warning Temperature"
@@ -2244,9 +2244,9 @@ msgstr ""
 #: src/performance_page/widgets/partition_usage_item.rs:133
 msgid "Additional mount point:"
 msgid_plural "Additional mount points:"
-msgstr[0] "Papildu piemontēšanas punkti:"
-msgstr[1] "Papildu piemontēšanas punkts:"
-msgstr[2] "Papildu piemontēšanas punkti:"
+msgstr[0] "Papildu montēšanas punkti:"
+msgstr[1] "Papildu montēšanas punkts:"
+msgstr[2] "Papildu montēšanas punkti:"
 
 #: src/performance_page/widgets/smart_sata_dialog_row.rs:104
 #, rust-format
