@@ -285,14 +285,15 @@ fn update_app(
 ) {
     let primary_processes = primary_processes(app, process_map);
 
-    row_model.set_app_pids(stoppable_pids(&primary_processes, process_map));
+    let main_pids = stoppable_pids(&primary_processes, process_map);
+    row_model.set_command_line(app_command_line(&main_pids, process_map));
+    row_model.set_app_pids(main_pids);
     if row_model.running_in_background() != app.background {
         row_model.set_running_in_background(app.background);
     }
 
     let list = row_model.children();
 
-    // nothing to do/clear; it doesnt exist yet
     if primary_processes.is_empty() {
         clear_children(&list);
 
@@ -553,6 +554,16 @@ fn stoppable_pids(
         .collect()
 }
 
+fn app_command_line(main_pids: &[u32], process_map: &HashMap<u32, Process>) -> String {
+    main_pids
+        .iter()
+        .filter_map(|pid| process_map.get(pid))
+        .filter(|process| process.name != "xdg-dbus-proxy")
+        .min_by_key(|process| process.pid)
+        .map(|process| process.cmd.join(" "))
+        .unwrap_or_default()
+}
+
 fn find_stoppable_process(process: &Process, process_map: &HashMap<u32, Process>) -> Option<u32> {
     if process.name != "bwrap" {
         return Some(process.pid);
@@ -603,5 +614,38 @@ fn propagate_app_icons(
                 stack.push(*child);
             }
         }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn process(pid: u32, name: &str, cmd: &[&str], children: &[u32]) -> (u32, Process) {
+        let process = Process {
+            pid,
+            name: name.to_string(),
+            cmd: cmd.iter().map(|arg| arg.to_string()).collect(),
+            children: children.to_vec(),
+            ..Default::default()
+        };
+        (pid, process)
+    }
+
+    #[test]
+    fn app_command_line_skips_flatpak_dbus_proxy() {
+        let process_map = HashMap::from([
+            process(10, "bwrap", &["bwrap", "--args", "72", "--", "app"], &[13]),
+            process(11, "bwrap", &["bwrap", "--args", "74"], &[12]),
+            process(12, "xdg-dbus-proxy", &["xdg-dbus-proxy", "--args=73"], &[]),
+            process(13, "bwrap", &["bwrap", "--args", "72", "--", "app"], &[14]),
+            process(14, "app", &["/app/bin/app", "--new-window"], &[]),
+        ]);
+        let main_pids = stoppable_pids(&HashSet::from([10, 11]), &process_map);
+
+        assert_eq!(
+            app_command_line(&main_pids, &process_map),
+            "/app/bin/app --new-window"
+        );
     }
 }

@@ -140,8 +140,7 @@ mod imp {
                 .bind(&*model, "memory-usage", memory_label_formatter);
 
             swap_label_formatter(&*self.swap, model.swap_usage().into());
-            self.swap
-                .bind(&*model, "shared-memory-usage", swap_label_formatter);
+            self.swap.bind(&*model, "swap-usage", swap_label_formatter);
 
             drive_label_formatter(&*self.drives, model.disk_usage().into());
             self.drives

@@ -500,6 +500,7 @@ impl RowModelBuilder {
             this.pid.set(self.pid);
             this.service_id.set(self.service_id);
             this.name.set(self.name);
+            this.command_line.set(self.command_line);
 
             this.section_type.set(self.section_type);
 
@@ -552,5 +553,20 @@ impl RowModel {
 
     pub fn set_app_pids(&self, pids: Vec<u32>) {
         self.imp().app_pids.replace(pids);
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn builder_sets_command_line() {
+        let row_model = RowModelBuilder::new()
+            .content_type(ContentType::Process)
+            .command_line("/usr/bin/foo --bar baz")
+            .build();
+
+        assert_eq!(row_model.command_line(), "/usr/bin/foo --bar baz");
     }
 }
