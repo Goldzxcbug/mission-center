@@ -303,18 +303,14 @@
                     <li>Show SMART data for SATA and NVMe devices</li>
                     <li>Allow ejecting removable storage devices (optical disks, USB thumb drives, etc.)
                     </li>
-                    <li>Per-process network usage (see
-                        https://gitlab.com/mission-center-devs/mission-center/-/wikis/Home/Nethogs)
-                    </li>
+                    <li>Per-process network usage (see the Nethogs page on the project wiki)</li>
                     <li>Redesigned Apps Page with more information available for each app and process</li>
                 </ul>
                 <p>Noteworthy changes</p>
                 <ul>
                     <li>A new option to make graphs, in the Performance Page, glide smoothly</li>
                     <li>Visual and functional improvements in the Memory view</li>
-                    <li>Enabled all NVTOP supported GPUs including RaspberryPi (see
-                        https://github.com/Syllo/nvtop?tab=readme-ov-file#gpu-support)
-                    </li>
+                    <li>Enabled all NVTOP supported GPUs including RaspberryPi (see the NVTOP GPU support list)</li>
                     <li>Right sidebar in the Performance page is now more consistent between devices</li>
                     <li>Support for keyboard shortcuts</li>
                     <li>Show maximum bitrate for all network interfaces</li>
@@ -359,9 +355,7 @@
                     <li>Spanish by Espasant3</li>
                     <li>Tamil by anishprabu.t</li>
                 </ul>
-                <p>For a more detailed set of release notes see:
-                    https://gitlab.com/mission-center-devs/mission-center/-/wikis/Release-Notes/v1.0.0
-                </p>
+                <p>For a more detailed set of release notes, see the project wiki</p>
             </description>
         </release>
 
