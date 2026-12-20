@@ -309,14 +309,13 @@ fn update_app(
         .imp()
         .set_light_icon(LightCachedIcon::AppCachedKey(app.id.clone(), 24));
 
+    let app_subtree = process_subtrees(&primary_processes, process_map);
+    let usage_stats = usage_stats_of(&app_subtree, process_map);
+
     let displayed_processes = if !is_tree_view() {
-        let mut pids = HashSet::new();
-        for pid in &primary_processes {
-            collect_process_subtree(process_map, *pid, &mut pids);
-        }
-        pids
+        app_subtree
     } else {
-        primary_processes.clone()
+        primary_processes
     };
 
     list.retain(|object| {
@@ -334,15 +333,6 @@ fn update_app(
         .flatten()
         .map(|rm| rm.pid())
         .collect();
-
-    let mut usage_stats = ProcessUsageStats::default();
-
-    for process in primary_processes
-        .iter()
-        .filter_map(|pid| process_map.get(pid))
-    {
-        usage_stats.merge(&process.merged_usage_stats(&process_map));
-    }
 
     for pid in displayed_processes
         .iter()
@@ -597,6 +587,22 @@ pub(crate) fn collect_process_subtree(
     }
 }
 
+fn process_subtrees(roots: &HashSet<u32>, process_map: &HashMap<u32, Process>) -> HashSet<u32> {
+    let mut pids = HashSet::new();
+    for pid in roots {
+        collect_process_subtree(process_map, *pid, &mut pids);
+    }
+    pids
+}
+
+fn usage_stats_of(pids: &HashSet<u32>, process_map: &HashMap<u32, Process>) -> ProcessUsageStats {
+    let mut usage_stats = ProcessUsageStats::default();
+    for process in pids.iter().filter_map(|pid| process_map.get(pid)) {
+        usage_stats.merge(&process.usage_stats);
+    }
+    usage_stats
+}
+
 fn propagate_app_icons(
     process_map: &HashMap<u32, Process>,
     app_icons: &mut HashMap<u32, LightCachedIcon>,
@@ -647,5 +653,41 @@ mod tests {
             app_command_line(&main_pids, &process_map),
             "/app/bin/app --new-window"
         );
+    }
+
+    #[test]
+    fn app_usage_counts_each_process_once() {
+        let process_with_memory = |pid: u32, children: &[u32], memory_usage: u64| Process {
+            pid,
+            children: children.to_vec(),
+            usage_stats: ProcessUsageStats {
+                memory_usage,
+                ..Default::default()
+            },
+            ..Default::default()
+        };
+        let process_map: HashMap<u32, Process> = [
+            process_with_memory(1, &[2], 1),
+            process_with_memory(2, &[3], 10),
+            process_with_memory(3, &[4, 5], 100),
+            process_with_memory(4, &[], 1000),
+            process_with_memory(5, &[], 10000),
+        ]
+        .into_iter()
+        .map(|p| (p.pid, p))
+        .collect();
+        let app = App {
+            pids: vec![1, 3, 4, 5],
+            ..Default::default()
+        };
+
+        let primary = primary_processes(&app, &process_map);
+        assert_eq!(primary, HashSet::from([1, 3]));
+
+        let row_model = RowModelBuilder::new()
+            .content_type(ContentType::App)
+            .build();
+        update_app(&app, &process_map, &HashMap::new(), row_model.clone());
+        assert_eq!(row_model.memory_usage(), 11111);
     }
 }
