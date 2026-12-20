@@ -31,7 +31,7 @@ use crate::performance_page::widgets::{
 use crate::DataType;
 use crate::{application::INTERVAL_STEP, i18n::*, settings, to_short_human_readable_time};
 
-use super::PageExt;
+use super::{PageExt, MK_TO_0_C};
 
 mod imp {
     use super::*;
@@ -100,6 +100,7 @@ mod imp {
         pub slots_used: OnceCell<gtk::Label>,
         pub form_factor: OnceCell<gtk::Label>,
         pub ram_type: OnceCell<gtk::Label>,
+        pub temperature: OnceCell<gtk::Label>,
 
         pub legend_used: OnceCell<gtk::Picture>,
         pub legend_standby: OnceCell<gtk::Picture>,
@@ -154,6 +155,7 @@ mod imp {
                 slots_used: Default::default(),
                 form_factor: Default::default(),
                 ram_type: Default::default(),
+                temperature: Default::default(),
 
                 legend_used: Default::default(),
                 legend_standby: Default::default(),
@@ -542,6 +544,15 @@ mod imp {
                 l.set_text(&free)
             }
 
+            if let Some(temp_mk) = mem_info.temperature_milli_k {
+                if let Some(t) = this.temperature.get() {
+                    t.set_text(&format!(
+                        "{:.0} °C",
+                        (temp_mk as i32 + MK_TO_0_C) as f64 / 1000.
+                    ));
+                }
+            }
+
             let total_swap = crate::to_human_readable_nice(
                 readings.mem_info.swap_total as _,
                 &DataType::MemoryBytes,
@@ -588,7 +599,8 @@ mod imp {
     Speed:       {}
     Slots used:  {}
     Form factor: {}
-    Type:        {}"#,
+    Type:        {}
+    Temperature: {}"#,
                 self.total_ram.label(),
                 self.in_use
                     .get()
@@ -661,6 +673,16 @@ mod imp {
                     })
                     .unwrap_or(unknown.into()),
                 self.ram_type
+                    .get()
+                    .map(|l| {
+                        if !l.uses_markup() {
+                            l.label()
+                        } else {
+                            unknown.into()
+                        }
+                    })
+                    .unwrap_or(unknown.into()),
+                self.temperature
                     .get()
                     .map(|l| {
                         if !l.uses_markup() {
@@ -883,6 +905,12 @@ mod imp {
                 .expect("Could not find `ram_type` object in details pane");
             ram_type.set_label(default_label);
             let _ = self.ram_type.set(ram_type);
+
+            let temperature: gtk::Label = sidebar_content_builder
+                .object("temperature")
+                .expect("Could not find `temperature` object in details pane");
+            temperature.set_label(default_label);
+            let _ = self.temperature.set(temperature);
         }
     }
 

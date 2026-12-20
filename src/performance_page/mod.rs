@@ -2021,8 +2021,13 @@ mod imp {
 
                         summary.set_info1(format!("{} / {}", used, total,));
                         summary.set_info2(format!(
-                            "{}%",
-                            ((used_raw as f32 / total_raw as f32) * 100.).round()
+                            "{}%{}",
+                            ((used_raw as f32 / total_raw as f32) * 100.).round(),
+                            if let Some(temp_mk) = mem_info.temperature_milli_k {
+                                format!(" ({:.0} °C)", (temp_mk as i32 + MK_TO_0_C) as f64 / 1000.)
+                            } else {
+                                String::new()
+                            }
                         ));
 
                         result &= page.update_readings(readings);
